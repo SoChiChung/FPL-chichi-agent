@@ -5053,20 +5053,20 @@
       "live": {
         "gw": 12,
         "status": "live",
-        "points": 7.0,
-        "net_points": 7.0,
+        "points": 9.0,
+        "net_points": 9.0,
         "transfer_cost": 0,
         "active_chip": "wildcard",
-        "rank": 8458238,
+        "rank": 5844169,
         "points_source": "fpl_event_live",
         "rank_source": "fpl_provisional",
         "rank_checked_at": null,
-        "updated_at": "2026-11-28T17:21:28Z",
-        "played_count": 1,
+        "updated_at": "2026-11-28T23:19:36Z",
+        "played_count": 2,
         "total_active": 11,
         "captain_promoted": false,
-        "fixtures_started": 3,
-        "fixtures_finished": 3,
+        "fixtures_started": 4,
+        "fixtures_finished": 4,
         "fixtures_total": 10,
         "players": {
           "385": {
@@ -5142,13 +5142,13 @@
             "finished": false
           },
           "166": {
-            "points": 0.0,
-            "effective_points": 0.0,
-            "minutes": 0,
+            "points": 2.0,
+            "effective_points": 2.0,
+            "minutes": 82,
             "multiplier": 1.0,
             "auto_sub": null,
-            "started": false,
-            "finished": false
+            "started": true,
+            "finished": true
           },
           "79": {
             "points": 0.0,
@@ -5218,7 +5218,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-11-27T22:28:33Z",
-      "updated_at": "2026-11-28T17:21:34Z",
+      "updated_at": "2026-11-28T23:19:40Z",
       "decision": {
         "formation": "343",
         "captain": {
@@ -5367,7 +5367,7 @@
               {
                 "gw": 13,
                 "players": 8,
-                "strength": 395.92,
+                "strength": 394.52,
                 "reasons": {
                   "blank": 0,
                   "difficult": 8
@@ -5376,15 +5376,15 @@
             ]
           },
           "signals": {
-            "bench_score": 219.8,
+            "bench_score": 218.88,
             "bench_xp": 18.28,
             "wildcard_five_gw_gain": null,
-            "captain_score": 87.46,
-            "captain_xp": 6.0,
+            "captain_score": 87.36,
+            "captain_xp": 6.01,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 2.0,
-            "free_hit_net_gain": 2.77,
-            "free_hit_risk_adjusted_gain": 2.77,
+            "free_hit_net_gain": 3.08,
+            "free_hit_risk_adjusted_gain": 3.08,
             "free_hit_required_gain": 8.0,
             "free_hit_confidence": 1.0
           }
@@ -5392,18 +5392,18 @@
         "recommended_chip": null,
         "transfer_package": {
           "gain": 0.0,
-          "five_gw_before": 321.02,
-          "five_gw_after": 321.02,
+          "five_gw_before": 321.13,
+          "five_gw_after": 321.13,
           "five_gw_net_gain": 0.0,
-          "per_gw_average_before": 64.2,
-          "per_gw_average_after": 64.2,
+          "per_gw_average_before": 64.23,
+          "per_gw_average_after": 64.23,
           "per_gw_average_net_gain": 0.0,
           "hit_cost": 0,
           "projection_before": {
             "rounds": [
               {
                 "gw": 13,
-                "points": 61.08,
+                "points": 61.11,
                 "xi": [
                   572,
                   112,
@@ -5421,7 +5421,7 @@
               },
               {
                 "gw": 14,
-                "points": 65.61,
+                "points": 65.64,
                 "xi": [
                   385,
                   60,
@@ -5439,7 +5439,7 @@
               },
               {
                 "gw": 15,
-                "points": 62.41,
+                "points": 62.43,
                 "xi": [
                   572,
                   115,
@@ -5475,7 +5475,7 @@
               },
               {
                 "gw": 17,
-                "points": 62.38,
+                "points": 62.41,
                 "xi": [
                   385,
                   4,
@@ -5492,13 +5492,13 @@
                 "captain": 4
               }
             ],
-            "points": 321.02
+            "points": 321.13
           },
           "projection_after": {
             "rounds": [
               {
                 "gw": 13,
-                "points": 61.08,
+                "points": 61.11,
                 "xi": [
                   572,
                   112,
@@ -5516,7 +5516,7 @@
               },
               {
                 "gw": 14,
-                "points": 65.61,
+                "points": 65.64,
                 "xi": [
                   385,
                   60,
@@ -5534,7 +5534,7 @@
               },
               {
                 "gw": 15,
-                "points": 62.41,
+                "points": 62.43,
                 "xi": [
                   572,
                   115,
@@ -5570,7 +5570,7 @@
               },
               {
                 "gw": 17,
-                "points": 62.38,
+                "points": 62.41,
                 "xi": [
                   385,
                   4,
@@ -5587,7 +5587,7 @@
                 "captain": 4
               }
             ],
-            "points": 321.02
+            "points": 321.13
           },
           "gain_multiplier": 1.0,
           "minimum_hit_return_multiple": 2.0,
@@ -5604,23 +5604,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.1603,
+              "intercept": 2.1664,
               "slope": 0.025,
               "samples": 25
             },
             "DEF": {
-              "intercept": 1.9518,
+              "intercept": 1.9573,
               "slope": 0.025,
               "samples": 137
             },
             "MID": {
-              "intercept": 1.623,
+              "intercept": 1.6349,
               "slope": 0.0323,
               "samples": 175
             },
             "FWD": {
-              "intercept": 0.201,
-              "slope": 0.0828,
+              "intercept": 0.2079,
+              "slope": 0.0831,
               "samples": 40
             }
           }
@@ -5771,16 +5771,16 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW13 最优首发：阵型 343，预计单轮 60.6 分（Total Lineup Score 665.76；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW13 最优首发：阵型 343，预计单轮 60.6 分（Total Lineup Score 663.55；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "captain",
           "player": "Wirtz",
-          "detail": "单轮预计 6.0 分 · Captain Score 87.46（首发 11 人中最高；Lineup Score 78.13）"
+          "detail": "单轮预计 6.0 分 · Captain Score 87.36（首发 11 人中最高；Lineup Score 77.86）"
         },
         {
           "topic": "chip",
-          "detail": "Free Hit 暂不建议：模型净增经数据可信度调整后为 2.77 分，低于 8.00 分门槛"
+          "detail": "Free Hit 暂不建议：模型净增经数据可信度调整后为 3.08 分，低于 8.00 分门槛"
         },
         {
           "topic": "transfer_status",
@@ -5796,12 +5796,12 @@
         }
       ],
       "metrics": {
-        "team_market_score": 507.63,
-        "captain_market_score": 50.44,
-        "formation_market_score": 370.77,
-        "team_lineup_score": 665.76,
-        "team_projected_points": 60.59,
-        "captain_score": 87.46
+        "team_market_score": 499.92,
+        "captain_market_score": 50.56,
+        "formation_market_score": 364.36,
+        "team_lineup_score": 663.55,
+        "team_projected_points": 60.61,
+        "captain_score": 87.36
       },
       "budget_before": 4.5,
       "budget_after": 4.5,
