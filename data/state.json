@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
   "current_gw": 13,
-  "points": 500,
-  "rank": 9009603,
+  "points": 509,
+  "rank": 8930102,
   "gameweek3_league": {
     "id": 278,
     "name": "Gameweek 3",
-    "rank": 68876,
+    "rank": 59200,
     "rank_count": 504388
   },
   "bank": 4.5,
@@ -15,7 +15,7 @@
   "captain": "Groß",
   "vice": "N.Jackson",
   "next_deadline": "2026-12-01T18:30:00Z",
-  "last_update": "2026-11-29T08:43:34Z",
+  "last_update": "2026-11-29T13:55:35Z",
   "team": [
     {
       "id": 385,
@@ -45,8 +45,8 @@
       "direct_freekicks_order": null,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 10896,
-      "transfers_out_event": 2162,
+      "transfers_in_event": 14203,
+      "transfers_out_event": 2606,
       "points_per_game": 5.2,
       "starting": true,
       "multiplier": 1,
@@ -54,20 +54,20 @@
       "is_vice_captain": false,
       "selling_price": 5.1,
       "purchase_price": 5.1,
-      "market_score": 20.82,
+      "market_score": 20.26,
       "score_breakdown": {
         "projection": null,
         "form": null,
         "streak": null,
-        "clean_sheet": 11.18,
+        "clean_sheet": 11.71,
         "fixture": 0.0,
         "attack": null,
         "attack_potential": null
       },
-      "lineup_score": 32.07,
-      "five_gw_points": 21.84,
+      "lineup_score": 32.21,
+      "five_gw_points": 21.85,
       "horizon_points": [
-        3.54,
+        3.55,
         5.18,
         3.84,
         5.01,
@@ -81,7 +81,7 @@
         17
       ],
       "xgi_share": 0.0018,
-      "projected_points": 3.54,
+      "projected_points": 3.55,
       "starting_probability": 0.9615,
       "fixtures": [
         {
@@ -90,7 +90,7 @@
           "difficulty": 5
         }
       ],
-      "lineup_score_before_availability_adjustment": 9.75,
+      "lineup_score_before_availability_adjustment": 9.91,
       "captain_score": 0.0
     },
     {
@@ -104,8 +104,8 @@
       "price": 8.1,
       "now_cost": 81,
       "cost_change_start": 1,
-      "selected_by": 27.0,
-      "selected_by_percent": 27.0,
+      "selected_by": 27.1,
+      "selected_by_percent": 27.1,
       "form": "3.8",
       "total_points": 67,
       "minutes": 990,
@@ -121,8 +121,8 @@
       "direct_freekicks_order": null,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 12153,
-      "transfers_out_event": 2182,
+      "transfers_in_event": 14614,
+      "transfers_out_event": 2689,
       "points_per_game": 6.1,
       "starting": true,
       "multiplier": 1,
@@ -130,17 +130,17 @@
       "is_vice_captain": false,
       "selling_price": 8.0,
       "purchase_price": 8.0,
-      "market_score": 31.76,
+      "market_score": 31.01,
       "score_breakdown": {
-        "projection": 57.41,
-        "form": 55.42,
+        "projection": 57.04,
+        "form": 46.94,
         "streak": 42.86,
-        "clean_sheet": 73.1,
+        "clean_sheet": 72.82,
         "fixture": 43.06,
-        "attack": 54.73,
-        "attack_potential": 55.56
+        "attack": 52.39,
+        "attack_potential": 53.6
       },
-      "lineup_score": 57.77,
+      "lineup_score": 57.6,
       "five_gw_points": 27.19,
       "horizon_points": [
         4.8,
@@ -166,8 +166,8 @@
           "difficulty": 4
         }
       ],
-      "lineup_score_before_availability_adjustment": 55.48,
-      "captain_score": 49.82
+      "lineup_score_before_availability_adjustment": 54.97,
+      "captain_score": 49.7
     },
     {
       "id": 112,
@@ -180,8 +180,8 @@
       "price": 5.2,
       "now_cost": 52,
       "cost_change_start": 2,
-      "selected_by": 21.7,
-      "selected_by_percent": 21.7,
+      "selected_by": 21.8,
+      "selected_by_percent": 21.8,
       "form": "6.2",
       "total_points": 63,
       "minutes": 990,
@@ -197,8 +197,8 @@
       "direct_freekicks_order": null,
       "status": "a",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 25101,
-      "transfers_out_event": 1142,
+      "transfers_in_event": 28603,
+      "transfers_out_event": 1473,
       "points_per_game": 5.7,
       "starting": true,
       "multiplier": 1,
@@ -206,17 +206,17 @@
       "is_vice_captain": false,
       "selling_price": 5.2,
       "purchase_price": 5.2,
-      "market_score": 32.15,
+      "market_score": 30.99,
       "score_breakdown": {
-        "projection": 60.19,
-        "form": 84.34,
+        "projection": 60.16,
+        "form": 71.43,
         "streak": 71.43,
-        "clean_sheet": 72.94,
+        "clean_sheet": 73.05,
         "fixture": 78.69,
-        "attack": 67.91,
-        "attack_potential": 66.14
+        "attack": 64.67,
+        "attack_potential": 63.54
       },
-      "lineup_score": 69.28,
+      "lineup_score": 69.11,
       "five_gw_points": 25.13,
       "horizon_points": [
         5.79,
@@ -242,8 +242,8 @@
           "difficulty": 2
         }
       ],
-      "lineup_score_before_availability_adjustment": 65.72,
-      "captain_score": 60.08
+      "lineup_score_before_availability_adjustment": 65.21,
+      "captain_score": 59.98
     },
     {
       "id": 504,
@@ -273,8 +273,8 @@
       "direct_freekicks_order": 5,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 12672,
-      "transfers_out_event": 1969,
+      "transfers_in_event": 15173,
+      "transfers_out_event": 2399,
       "points_per_game": 6.4,
       "starting": true,
       "multiplier": 1,
@@ -282,17 +282,17 @@
       "is_vice_captain": false,
       "selling_price": 5.3,
       "purchase_price": 5.3,
-      "market_score": 23.12,
+      "market_score": 22.31,
       "score_breakdown": {
-        "projection": 37.18,
-        "form": 63.86,
+        "projection": 37.04,
+        "form": 54.08,
         "streak": 42.86,
-        "clean_sheet": 37.03,
+        "clean_sheet": 37.38,
         "fixture": 37.19,
-        "attack": 44.7,
-        "attack_potential": 43.08
+        "attack": 42.17,
+        "attack_potential": 41.03
       },
-      "lineup_score": 46.47,
+      "lineup_score": 46.39,
       "five_gw_points": 25.18,
       "horizon_points": [
         4.26,
@@ -318,7 +318,7 @@
           "difficulty": 4
         }
       ],
-      "lineup_score_before_availability_adjustment": 35.06,
+      "lineup_score_before_availability_adjustment": 34.8,
       "captain_score": 0.0
     },
     {
@@ -349,8 +349,8 @@
       "direct_freekicks_order": 4,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 13497,
-      "transfers_out_event": 2025,
+      "transfers_in_event": 16327,
+      "transfers_out_event": 2464,
       "points_per_game": 6.9,
       "starting": true,
       "multiplier": 1,
@@ -358,17 +358,17 @@
       "is_vice_captain": false,
       "selling_price": 5.0,
       "purchase_price": 4.5,
-      "market_score": 46.66,
+      "market_score": 45.88,
       "score_breakdown": {
-        "projection": 37.18,
-        "form": 57.83,
+        "projection": 37.04,
+        "form": 48.98,
         "streak": 42.86,
-        "clean_sheet": 37.03,
+        "clean_sheet": 37.38,
         "fixture": 37.19,
-        "attack": 43.19,
-        "attack_potential": 41.88
+        "attack": 40.9,
+        "attack_potential": 40.01
       },
-      "lineup_score": 50.21,
+      "lineup_score": 50.13,
       "five_gw_points": 27.09,
       "horizon_points": [
         4.53,
@@ -394,8 +394,8 @@
           "difficulty": 4
         }
       ],
-      "lineup_score_before_availability_adjustment": 39.61,
-      "captain_score": 0.0
+      "lineup_score_before_availability_adjustment": 39.38,
+      "captain_score": 45.3
     },
     {
       "id": 124,
@@ -425,8 +425,8 @@
       "direct_freekicks_order": 1,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 10951,
-      "transfers_out_event": 4550,
+      "transfers_in_event": 12806,
+      "transfers_out_event": 6046,
       "points_per_game": 6.7,
       "starting": true,
       "multiplier": 2,
@@ -434,17 +434,17 @@
       "is_vice_captain": false,
       "selling_price": 6.3,
       "purchase_price": 6.3,
-      "market_score": 44.64,
+      "market_score": 43.68,
       "score_breakdown": {
-        "projection": 37.18,
-        "form": 57.83,
+        "projection": 37.04,
+        "form": 48.98,
         "streak": 28.57,
         "clean_sheet": null,
         "fixture": 37.19,
-        "attack": 41.05,
-        "attack_potential": 40.45
+        "attack": 38.75,
+        "attack_potential": 38.58
       },
-      "lineup_score": 47.59,
+      "lineup_score": 46.61,
       "five_gw_points": 25.75,
       "horizon_points": [
         4.01,
@@ -470,7 +470,7 @@
           "difficulty": 4
         }
       ],
-      "lineup_score_before_availability_adjustment": 44.35,
+      "lineup_score_before_availability_adjustment": 41.47,
       "captain_score": 0.0
     },
     {
@@ -501,8 +501,8 @@
       "direct_freekicks_order": 1,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 20329,
-      "transfers_out_event": 4329,
+      "transfers_in_event": 23404,
+      "transfers_out_event": 5935,
       "points_per_game": 6.0,
       "starting": true,
       "multiplier": 1,
@@ -510,20 +510,20 @@
       "is_vice_captain": false,
       "selling_price": 6.7,
       "purchase_price": 6.6,
-      "market_score": 37.92,
+      "market_score": 36.72,
       "score_breakdown": {
-        "projection": 45.28,
-        "form": 51.81,
+        "projection": 44.96,
+        "form": 43.88,
         "streak": 57.14,
         "clean_sheet": null,
         "fixture": 50.76,
-        "attack": 48.69,
-        "attack_potential": 47.77
+        "attack": 46.52,
+        "attack_potential": 45.96
       },
-      "lineup_score": 53.47,
-      "five_gw_points": 26.22,
+      "lineup_score": 52.48,
+      "five_gw_points": 26.21,
       "horizon_points": [
-        4.6,
+        4.59,
         6.46,
         3.73,
         6.36,
@@ -537,7 +537,7 @@
         17
       ],
       "xgi_share": 0.3533,
-      "projected_points": 4.6,
+      "projected_points": 4.59,
       "starting_probability": 0.9583,
       "fixtures": [
         {
@@ -546,8 +546,8 @@
           "difficulty": 4
         }
       ],
-      "lineup_score_before_availability_adjustment": 47.57,
-      "captain_score": 62.69
+      "lineup_score_before_availability_adjustment": 44.88,
+      "captain_score": 62.06
     },
     {
       "id": 366,
@@ -560,50 +560,50 @@
       "price": 7.6,
       "now_cost": 76,
       "cost_change_start": 1,
-      "selected_by": 17.7,
-      "selected_by_percent": 17.7,
-      "form": "7.2",
-      "total_points": 60,
-      "minutes": 881,
-      "starts": 11,
-      "expected_goals": 2.19,
-      "expected_assists": 2.31,
-      "expected_goal_involvements": 4.5,
+      "selected_by": 18.0,
+      "selected_by_percent": 18.0,
+      "form": "9.0",
+      "total_points": 67,
+      "minutes": 969,
+      "starts": 12,
+      "expected_goals": 2.42,
+      "expected_assists": 2.54,
+      "expected_goal_involvements": 4.96,
       "clean_sheets": 5,
-      "bonus": 6,
-      "defensive_contribution": 72.0,
+      "bonus": 8,
+      "defensive_contribution": 80.0,
       "penalties_order": 4,
       "corners_and_indirect_freekicks_order": 3,
       "direct_freekicks_order": 2,
       "status": "a",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 106247,
-      "transfers_out_event": 621,
-      "points_per_game": 5.5,
+      "transfers_in_event": 134185,
+      "transfers_out_event": 819,
+      "points_per_game": 5.6,
       "starting": true,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
       "selling_price": 7.5,
       "purchase_price": 7.5,
-      "market_score": 50.62,
+      "market_score": 50.8,
       "score_breakdown": {
         "projection": 100.0,
-        "form": 96.39,
+        "form": 100.0,
         "streak": 85.71,
         "clean_sheet": null,
         "fixture": 89.89,
-        "attack": 96.95,
-        "attack_potential": 97.85
+        "attack": 97.86,
+        "attack_potential": 98.57
       },
-      "lineup_score": 78.39,
-      "five_gw_points": 26.38,
+      "lineup_score": 83.64,
+      "five_gw_points": 28.88,
       "horizon_points": [
-        6.06,
-        3.99,
-        5.36,
-        5.3,
-        5.67
+        6.65,
+        4.34,
+        5.88,
+        5.81,
+        6.2
       ],
       "projection_gws": [
         13,
@@ -612,9 +612,9 @@
         16,
         17
       ],
-      "xgi_share": 0.2618,
-      "projected_points": 6.06,
-      "starting_probability": 0.9583,
+      "xgi_share": 0.2645,
+      "projected_points": 6.65,
+      "starting_probability": 0.9615,
       "fixtures": [
         {
           "opponent": "SUN",
@@ -622,8 +622,8 @@
           "difficulty": 2
         }
       ],
-      "lineup_score_before_availability_adjustment": 86.16,
-      "captain_score": 87.81
+      "lineup_score_before_availability_adjustment": 87.28,
+      "captain_score": 93.28
     },
     {
       "id": 166,
@@ -653,8 +653,8 @@
       "direct_freekicks_order": null,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 14896,
-      "transfers_out_event": 16403,
+      "transfers_in_event": 17456,
+      "transfers_out_event": 21204,
       "points_per_game": 5.3,
       "starting": true,
       "multiplier": 1,
@@ -662,17 +662,17 @@
       "is_vice_captain": true,
       "selling_price": 7.1,
       "purchase_price": 6.9,
-      "market_score": 35.0,
+      "market_score": 33.87,
       "score_breakdown": {
-        "projection": 57.72,
-        "form": 81.93,
+        "projection": 58.03,
+        "form": 69.39,
         "streak": 42.86,
         "clean_sheet": null,
         "fixture": 81.01,
-        "attack": 61.54,
-        "attack_potential": 61.08
+        "attack": 58.59,
+        "attack_potential": 58.78
       },
-      "lineup_score": 61.7,
+      "lineup_score": 60.37,
       "five_gw_points": 24.7,
       "horizon_points": [
         5.16,
@@ -698,8 +698,8 @@
           "difficulty": 3
         }
       ],
-      "lineup_score_before_availability_adjustment": 62.26,
-      "captain_score": 73.84
+      "lineup_score_before_availability_adjustment": 58.05,
+      "captain_score": 73.11
     },
     {
       "id": 79,
@@ -729,8 +729,8 @@
       "direct_freekicks_order": null,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 24753,
-      "transfers_out_event": 4085,
+      "transfers_in_event": 29683,
+      "transfers_out_event": 4880,
       "points_per_game": 6.1,
       "starting": true,
       "multiplier": 1,
@@ -738,17 +738,17 @@
       "is_vice_captain": false,
       "selling_price": 6.3,
       "purchase_price": 6.1,
-      "market_score": 35.63,
+      "market_score": 34.77,
       "score_breakdown": {
-        "projection": 45.28,
-        "form": 81.93,
+        "projection": 44.96,
+        "form": 69.39,
         "streak": 100.0,
         "clean_sheet": null,
         "fixture": 50.76,
-        "attack": 62.65,
-        "attack_potential": 58.08
+        "attack": 59.32,
+        "attack_potential": 55.35
       },
-      "lineup_score": 55.21,
+      "lineup_score": 53.74,
       "five_gw_points": 24.98,
       "horizon_points": [
         4.3,
@@ -774,8 +774,8 @@
           "difficulty": 4
         }
       ],
-      "lineup_score_before_availability_adjustment": 59.91,
-      "captain_score": 64.37
+      "lineup_score_before_availability_adjustment": 55.57,
+      "captain_score": 63.51
     },
     {
       "id": 379,
@@ -788,50 +788,50 @@
       "price": 9.4,
       "now_cost": 94,
       "cost_change_start": 4,
-      "selected_by": 29.4,
-      "selected_by_percent": 29.4,
-      "form": "3.8",
-      "total_points": 66,
-      "minutes": 831,
-      "starts": 10,
-      "expected_goals": 6.2,
-      "expected_assists": 0.32,
-      "expected_goal_involvements": 6.52,
+      "selected_by": 29.5,
+      "selected_by_percent": 29.5,
+      "form": "4.2",
+      "total_points": 68,
+      "minutes": 921,
+      "starts": 11,
+      "expected_goals": 6.84,
+      "expected_assists": 0.55,
+      "expected_goal_involvements": 7.39,
       "clean_sheets": 6,
       "bonus": 16,
-      "defensive_contribution": 22.0,
+      "defensive_contribution": 25.0,
       "penalties_order": 2,
       "corners_and_indirect_freekicks_order": null,
       "direct_freekicks_order": null,
       "status": "a",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 29835,
-      "transfers_out_event": 2015,
-      "points_per_game": 6.6,
+      "transfers_in_event": 35917,
+      "transfers_out_event": 2744,
+      "points_per_game": 6.2,
       "starting": true,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
       "selling_price": 9.4,
       "purchase_price": 9.4,
-      "market_score": 37.76,
+      "market_score": 36.87,
       "score_breakdown": {
         "projection": 100.0,
-        "form": 55.42,
+        "form": 51.02,
         "streak": 85.71,
         "clean_sheet": null,
         "fixture": 89.89,
-        "attack": 86.71,
-        "attack_potential": 89.66
+        "attack": 85.61,
+        "attack_potential": 88.78
       },
-      "lineup_score": 68.83,
-      "five_gw_points": 25.12,
+      "lineup_score": 69.73,
+      "five_gw_points": 25.76,
       "horizon_points": [
-        5.72,
-        3.91,
-        5.08,
-        5.01,
-        5.4
+        5.87,
+        4.0,
+        5.21,
+        5.14,
+        5.54
       ],
       "projection_gws": [
         13,
@@ -840,9 +840,9 @@
         16,
         17
       ],
-      "xgi_share": 0.3782,
-      "projected_points": 5.72,
-      "starting_probability": 0.875,
+      "xgi_share": 0.3903,
+      "projected_points": 5.87,
+      "starting_probability": 0.8846,
       "fixtures": [
         {
           "opponent": "SUN",
@@ -850,8 +850,8 @@
           "difficulty": 2
         }
       ],
-      "lineup_score_before_availability_adjustment": 70.98,
-      "captain_score": 87.57
+      "lineup_score_before_availability_adjustment": 69.37,
+      "captain_score": 88.84
     },
     {
       "id": 572,
@@ -881,8 +881,8 @@
       "direct_freekicks_order": null,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 5215,
-      "transfers_out_event": 1233,
+      "transfers_in_event": 6113,
+      "transfers_out_event": 1531,
       "points_per_game": 5.4,
       "starting": false,
       "multiplier": 0,
@@ -890,17 +890,17 @@
       "is_vice_captain": false,
       "selling_price": 4.7,
       "purchase_price": 4.7,
-      "market_score": 22.54,
+      "market_score": 21.74,
       "score_breakdown": {
         "projection": null,
         "form": null,
         "streak": null,
-        "clean_sheet": 30.91,
+        "clean_sheet": 30.51,
         "fixture": 72.29,
         "attack": null,
         "attack_potential": null
       },
-      "lineup_score": 49.35,
+      "lineup_score": 49.23,
       "five_gw_points": 19.21,
       "horizon_points": [
         4.34,
@@ -926,8 +926,8 @@
           "difficulty": 3
         }
       ],
-      "lineup_score_before_availability_adjustment": 41.65,
-      "captain_score": 29.72
+      "lineup_score_before_availability_adjustment": 41.29,
+      "captain_score": 29.6
     },
     {
       "id": 60,
@@ -940,8 +940,8 @@
       "price": 5.7,
       "now_cost": 57,
       "cost_change_start": 2,
-      "selected_by": 5.4,
-      "selected_by_percent": 5.4,
+      "selected_by": 5.5,
+      "selected_by_percent": 5.5,
       "form": "6.0",
       "total_points": 56,
       "minutes": 990,
@@ -957,8 +957,8 @@
       "direct_freekicks_order": null,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 10949,
-      "transfers_out_event": 1026,
+      "transfers_in_event": 12799,
+      "transfers_out_event": 1288,
       "points_per_game": 5.1,
       "starting": false,
       "multiplier": 0,
@@ -966,17 +966,17 @@
       "is_vice_captain": false,
       "selling_price": 5.7,
       "purchase_price": 5.7,
-      "market_score": 18.78,
+      "market_score": 17.96,
       "score_breakdown": {
-        "projection": 45.28,
-        "form": 81.93,
+        "projection": 44.96,
+        "form": 69.39,
         "streak": 71.43,
-        "clean_sheet": 45.48,
+        "clean_sheet": 45.66,
         "fixture": 50.76,
-        "attack": 58.37,
-        "attack_potential": 55.23
+        "attack": 55.04,
+        "attack_potential": 52.49
       },
-      "lineup_score": 52.0,
+      "lineup_score": 51.86,
       "five_gw_points": 24.56,
       "horizon_points": [
         4.62,
@@ -1002,8 +1002,8 @@
           "difficulty": 4
         }
       ],
-      "lineup_score_before_availability_adjustment": 42.75,
-      "captain_score": 44.23
+      "lineup_score_before_availability_adjustment": 42.33,
+      "captain_score": 44.13
     },
     {
       "id": 40,
@@ -1016,8 +1016,8 @@
       "price": 8.3,
       "now_cost": 83,
       "cost_change_start": 8,
-      "selected_by": 54.4,
-      "selected_by_percent": 54.4,
+      "selected_by": 54.3,
+      "selected_by_percent": 54.3,
       "form": "4.5",
       "total_points": 59,
       "minutes": 1060,
@@ -1033,8 +1033,8 @@
       "direct_freekicks_order": 4,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 6075,
-      "transfers_out_event": 42380,
+      "transfers_in_event": 7184,
+      "transfers_out_event": 51817,
       "points_per_game": 4.9,
       "starting": false,
       "multiplier": 0,
@@ -1042,17 +1042,17 @@
       "is_vice_captain": false,
       "selling_price": 7.9,
       "purchase_price": 7.5,
-      "market_score": 36.37,
+      "market_score": 35.57,
       "score_breakdown": {
-        "projection": 84.19,
-        "form": 63.86,
+        "projection": 84.44,
+        "form": 54.08,
         "streak": 71.43,
         "clean_sheet": null,
         "fixture": 97.0,
-        "attack": 77.19,
-        "attack_potential": 78.85
+        "attack": 74.9,
+        "attack_potential": 77.07
       },
-      "lineup_score": 66.75,
+      "lineup_score": 65.73,
       "five_gw_points": 21.67,
       "horizon_points": [
         5.28,
@@ -1078,8 +1078,8 @@
           "difficulty": 2
         }
       ],
-      "lineup_score_before_availability_adjustment": 70.32,
-      "captain_score": 78.02
+      "lineup_score_before_availability_adjustment": 67.29,
+      "captain_score": 77.48
     },
     {
       "id": 15,
@@ -1109,8 +1109,8 @@
       "direct_freekicks_order": 4,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 7727,
-      "transfers_out_event": 4169,
+      "transfers_in_event": 8822,
+      "transfers_out_event": 5458,
       "points_per_game": 5.0,
       "starting": false,
       "multiplier": 0,
@@ -1118,17 +1118,17 @@
       "is_vice_captain": false,
       "selling_price": 6.7,
       "purchase_price": 6.7,
-      "market_score": 23.94,
+      "market_score": 22.99,
       "score_breakdown": {
-        "projection": 57.41,
-        "form": 67.47,
+        "projection": 57.04,
+        "form": 57.14,
         "streak": 85.71,
         "clean_sheet": null,
         "fixture": 43.06,
-        "attack": 64.17,
-        "attack_potential": 62.25
+        "attack": 61.37,
+        "attack_potential": 59.93
       },
-      "lineup_score": 50.44,
+      "lineup_score": 49.3,
       "five_gw_points": 24.7,
       "horizon_points": [
         4.02,
@@ -1154,27 +1154,27 @@
           "difficulty": 4
         }
       ],
-      "lineup_score_before_availability_adjustment": 52.56,
-      "captain_score": 59.72
+      "lineup_score_before_availability_adjustment": 49.19,
+      "captain_score": 0.0
     }
   ],
   "live_gameweek": {
     "gw": 12,
     "status": "live",
-    "points": 9.0,
-    "net_points": 9.0,
+    "points": 18.0,
+    "net_points": 18.0,
     "transfer_cost": 0,
     "active_chip": "wildcard",
     "rank": 5844169,
     "points_source": "fpl_event_live",
     "rank_source": "fpl_provisional",
     "rank_checked_at": null,
-    "updated_at": "2026-11-29T08:43:35Z",
-    "played_count": 2,
+    "updated_at": "2026-11-29T13:55:35Z",
+    "played_count": 4,
     "total_active": 11,
     "captain_promoted": false,
-    "fixtures_started": 4,
-    "fixtures_finished": 4,
+    "fixtures_started": 5,
+    "fixtures_finished": 5,
     "fixtures_total": 10,
     "players": {
       "385": {
@@ -1241,13 +1241,13 @@
         "finished": false
       },
       "366": {
-        "points": 0.0,
-        "effective_points": 0.0,
-        "minutes": 0,
+        "points": 7.0,
+        "effective_points": 7.0,
+        "minutes": 88,
         "multiplier": 1.0,
         "auto_sub": null,
-        "started": false,
-        "finished": false
+        "started": true,
+        "finished": true
       },
       "166": {
         "points": 2.0,
@@ -1268,13 +1268,13 @@
         "finished": false
       },
       "379": {
-        "points": 0.0,
-        "effective_points": 0.0,
-        "minutes": 0,
+        "points": 2.0,
+        "effective_points": 2.0,
+        "minutes": 90,
         "multiplier": 1.0,
         "auto_sub": null,
-        "started": false,
-        "finished": false
+        "started": true,
+        "finished": true
       },
       "572": {
         "points": 0.0,
@@ -1327,7 +1327,7 @@
   },
   "decision": {
     "target_gw": 13,
-    "formation": "343",
+    "formation": "433",
     "captain": {
       "id": 366,
       "name": "Wirtz",
@@ -1339,50 +1339,50 @@
       "price": 7.6,
       "now_cost": 76,
       "cost_change_start": 1,
-      "selected_by": 17.7,
-      "selected_by_percent": 17.7,
-      "form": "7.2",
-      "total_points": 60,
-      "minutes": 881,
-      "starts": 11,
-      "expected_goals": 2.19,
-      "expected_assists": 2.31,
-      "expected_goal_involvements": 4.5,
+      "selected_by": 18.0,
+      "selected_by_percent": 18.0,
+      "form": "9.0",
+      "total_points": 67,
+      "minutes": 969,
+      "starts": 12,
+      "expected_goals": 2.42,
+      "expected_assists": 2.54,
+      "expected_goal_involvements": 4.96,
       "clean_sheets": 5,
-      "bonus": 6,
-      "defensive_contribution": 72.0,
+      "bonus": 8,
+      "defensive_contribution": 80.0,
       "penalties_order": 4,
       "corners_and_indirect_freekicks_order": 3,
       "direct_freekicks_order": 2,
       "status": "a",
       "chance_of_playing_next_round": 100,
-      "transfers_in_event": 106247,
-      "transfers_out_event": 621,
-      "points_per_game": 5.5,
+      "transfers_in_event": 134185,
+      "transfers_out_event": 819,
+      "points_per_game": 5.6,
       "starting": true,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
       "selling_price": 7.5,
       "purchase_price": 7.5,
-      "market_score": 50.62,
+      "market_score": 50.8,
       "score_breakdown": {
         "projection": 100.0,
-        "form": 96.39,
+        "form": 100.0,
         "streak": 85.71,
         "clean_sheet": null,
         "fixture": 89.89,
-        "attack": 96.95,
-        "attack_potential": 97.85
+        "attack": 97.86,
+        "attack_potential": 98.57
       },
-      "lineup_score": 78.39,
-      "five_gw_points": 26.38,
+      "lineup_score": 83.64,
+      "five_gw_points": 28.88,
       "horizon_points": [
-        6.06,
-        3.99,
-        5.36,
-        5.3,
-        5.67
+        6.65,
+        4.34,
+        5.88,
+        5.81,
+        6.2
       ],
       "projection_gws": [
         13,
@@ -1391,9 +1391,9 @@
         16,
         17
       ],
-      "xgi_share": 0.2618,
-      "projected_points": 6.06,
-      "starting_probability": 0.9583,
+      "xgi_share": 0.2645,
+      "projected_points": 6.65,
+      "starting_probability": 0.9615,
       "fixtures": [
         {
           "opponent": "SUN",
@@ -1401,8 +1401,8 @@
           "difficulty": 2
         }
       ],
-      "lineup_score_before_availability_adjustment": 86.16,
-      "captain_score": 87.81
+      "lineup_score_before_availability_adjustment": 87.28,
+      "captain_score": 93.28
     },
     "vice": {
       "id": 40,
@@ -1415,8 +1415,8 @@
       "price": 8.3,
       "now_cost": 83,
       "cost_change_start": 8,
-      "selected_by": 54.4,
-      "selected_by_percent": 54.4,
+      "selected_by": 54.3,
+      "selected_by_percent": 54.3,
       "form": "4.5",
       "total_points": 59,
       "minutes": 1060,
@@ -1432,8 +1432,8 @@
       "direct_freekicks_order": 4,
       "status": "a",
       "chance_of_playing_next_round": null,
-      "transfers_in_event": 6075,
-      "transfers_out_event": 42380,
+      "transfers_in_event": 7184,
+      "transfers_out_event": 51817,
       "points_per_game": 4.9,
       "starting": false,
       "multiplier": 0,
@@ -1441,17 +1441,17 @@
       "is_vice_captain": false,
       "selling_price": 7.9,
       "purchase_price": 7.5,
-      "market_score": 36.37,
+      "market_score": 35.57,
       "score_breakdown": {
-        "projection": 84.19,
-        "form": 63.86,
+        "projection": 84.44,
+        "form": 54.08,
         "streak": 71.43,
         "clean_sheet": null,
         "fixture": 97.0,
-        "attack": 77.19,
-        "attack_potential": 78.85
+        "attack": 74.9,
+        "attack_potential": 77.07
       },
-      "lineup_score": 66.75,
+      "lineup_score": 65.73,
       "five_gw_points": 21.67,
       "horizon_points": [
         5.28,
@@ -1477,8 +1477,8 @@
           "difficulty": 2
         }
       ],
-      "lineup_score_before_availability_adjustment": 70.32,
-      "captain_score": 78.02
+      "lineup_score_before_availability_adjustment": 67.29,
+      "captain_score": 77.48
     },
     "starting_xi": [
       {
@@ -1498,6 +1498,10 @@
         "name": "Hill"
       },
       {
+        "id": 115,
+        "name": "De Cuyper"
+      },
+      {
         "id": 366,
         "name": "Wirtz"
       },
@@ -1508,10 +1512,6 @@
       {
         "id": 68,
         "name": "Tavernier"
-      },
-      {
-        "id": 15,
-        "name": "Ødegaard"
       },
       {
         "id": 379,
@@ -1528,8 +1528,8 @@
     ],
     "bench": [
       {
-        "id": 115,
-        "name": "De Cuyper"
+        "id": 15,
+        "name": "Ødegaard"
       },
       {
         "id": 124,
@@ -1603,8 +1603,8 @@
           "chip": "triple_captain",
           "name": "Triple Captain",
           "status": "available",
-          "target_gw": 14,
-          "reason": "上半程暂无双赛，锁定 GW14 Tavernier 主场优势赛程（单轮预计 6.5 分）"
+          "target_gw": 19,
+          "reason": "上半程暂无双赛，锁定 GW19 Wirtz 主场优势赛程（单轮预计 7.0 分）"
         }
       ],
       "chip_sequence": [
@@ -1617,7 +1617,7 @@
           {
             "gw": 13,
             "players": 8,
-            "strength": 393.23,
+            "strength": 388.46,
             "reasons": {
               "blank": 0,
               "difficult": 8
@@ -1626,15 +1626,15 @@
         ]
       },
       "signals": {
-        "bench_score": 218.54,
+        "bench_score": 216.12,
         "bench_xp": 18.26,
         "wildcard_five_gw_gain": null,
-        "captain_score": 87.81,
-        "captain_xp": 6.06,
+        "captain_score": 93.28,
+        "captain_xp": 6.65,
         "captain_fixture_count": 1,
         "captain_fixture_difficulty": 2.0,
-        "free_hit_net_gain": 3.2,
-        "free_hit_risk_adjusted_gain": 3.2,
+        "free_hit_net_gain": 3.57,
+        "free_hit_risk_adjusted_gain": 3.57,
         "free_hit_required_gain": 8.0,
         "free_hit_confidence": 1.0
       }
@@ -1646,18 +1646,18 @@
     "wildcard_squad": [],
     "transfer_package": {
       "gain": 0.0,
-      "five_gw_before": 321.29,
-      "five_gw_after": 321.29,
+      "five_gw_before": 325.15,
+      "five_gw_after": 325.15,
       "five_gw_net_gain": 0.0,
-      "per_gw_average_before": 64.26,
-      "per_gw_average_after": 64.26,
+      "per_gw_average_before": 65.03,
+      "per_gw_average_after": 65.03,
       "per_gw_average_net_gain": 0.0,
       "hit_cost": 0,
       "projection_before": {
         "rounds": [
           {
             "gw": 13,
-            "points": 61.26,
+            "points": 62.58,
             "xi": [
               572,
               112,
@@ -1693,7 +1693,7 @@
           },
           {
             "gw": 15,
-            "points": 62.43,
+            "points": 63.22,
             "xi": [
               572,
               115,
@@ -1701,17 +1701,17 @@
               4,
               504,
               60,
-              124,
               366,
+              124,
               15,
-              166,
-              379
+              379,
+              166
             ],
-            "captain": 115
+            "captain": 366
           },
           {
             "gw": 16,
-            "points": 69.54,
+            "points": 70.18,
             "xi": [
               385,
               115,
@@ -1720,8 +1720,8 @@
               4,
               68,
               124,
-              15,
               366,
+              15,
               79,
               379
             ],
@@ -1729,7 +1729,7 @@
           },
           {
             "gw": 17,
-            "points": 62.42,
+            "points": 63.53,
             "xi": [
               385,
               4,
@@ -1743,16 +1743,16 @@
               379,
               166
             ],
-            "captain": 4
+            "captain": 366
           }
         ],
-        "points": 321.29
+        "points": 325.15
       },
       "projection_after": {
         "rounds": [
           {
             "gw": 13,
-            "points": 61.26,
+            "points": 62.58,
             "xi": [
               572,
               112,
@@ -1788,7 +1788,7 @@
           },
           {
             "gw": 15,
-            "points": 62.43,
+            "points": 63.22,
             "xi": [
               572,
               115,
@@ -1796,17 +1796,17 @@
               4,
               504,
               60,
-              124,
               366,
+              124,
               15,
-              166,
-              379
+              379,
+              166
             ],
-            "captain": 115
+            "captain": 366
           },
           {
             "gw": 16,
-            "points": 69.54,
+            "points": 70.18,
             "xi": [
               385,
               115,
@@ -1815,8 +1815,8 @@
               4,
               68,
               124,
-              15,
               366,
+              15,
               79,
               379
             ],
@@ -1824,7 +1824,7 @@
           },
           {
             "gw": 17,
-            "points": 62.42,
+            "points": 63.53,
             "xi": [
               385,
               4,
@@ -1838,10 +1838,10 @@
               379,
               166
             ],
-            "captain": 4
+            "captain": 366
           }
         ],
-        "points": 321.29
+        "points": 325.15
       },
       "gain_multiplier": 1.0,
       "minimum_hit_return_multiple": 2.0,
@@ -1858,64 +1858,64 @@
       "score_base": "fpl_starting_xi_points_with_captain",
       "point_calibration": {
         "GKP": {
-          "intercept": 2.164,
+          "intercept": 2.1567,
           "slope": 0.025,
           "samples": 25
         },
         "DEF": {
-          "intercept": 1.9577,
+          "intercept": 1.9621,
           "slope": 0.025,
           "samples": 137
         },
         "MID": {
-          "intercept": 1.6162,
-          "slope": 0.0329,
+          "intercept": 1.7428,
+          "slope": 0.0307,
           "samples": 175
         },
         "FWD": {
-          "intercept": 0.163,
-          "slope": 0.0851,
+          "intercept": 0.3276,
+          "slope": 0.0847,
           "samples": 40
         }
       }
     },
     "transfer_notes": [
-      "当前首发健康，最优转会未来 5 轮仅净增 1.90 分（低于攒卡门槛 3.5 分），建议保留免费转会滚存至下轮联动发力"
+      "当前首发健康，最优转会未来 5 轮仅净增 1.62 分（低于攒卡门槛 3.5 分），建议保留免费转会滚存至下轮联动发力"
     ]
   },
   "lineup_scores": {
-    "385": 32.07,
-    "4": 57.77,
-    "112": 69.28,
-    "504": 46.47,
-    "115": 50.21,
-    "124": 47.59,
-    "68": 53.47,
-    "366": 78.39,
-    "166": 61.7,
-    "79": 55.21,
-    "379": 68.83,
-    "572": 49.35,
-    "60": 52.0,
-    "40": 66.75,
-    "15": 50.44
+    "385": 32.21,
+    "4": 57.6,
+    "112": 69.11,
+    "504": 46.39,
+    "115": 50.13,
+    "124": 46.61,
+    "68": 52.48,
+    "366": 83.64,
+    "166": 60.37,
+    "79": 53.74,
+    "379": 69.73,
+    "572": 49.23,
+    "60": 51.86,
+    "40": 65.73,
+    "15": 49.3
   },
   "captain_scores": {
     "385": 0.0,
-    "4": 49.82,
-    "112": 60.08,
+    "4": 49.7,
+    "112": 59.98,
     "504": 0.0,
-    "115": 0.0,
+    "115": 45.3,
     "124": 0.0,
-    "68": 62.69,
-    "366": 87.81,
-    "166": 73.84,
-    "79": 64.37,
-    "379": 87.57,
-    "572": 29.72,
-    "60": 44.23,
-    "40": 78.02,
-    "15": 59.72
+    "68": 62.06,
+    "366": 93.28,
+    "166": 73.11,
+    "79": 63.51,
+    "379": 88.84,
+    "572": 29.6,
+    "60": 44.13,
+    "40": 77.48,
+    "15": 0.0
   },
   "score_meta": {
     "target_gw": 13,
@@ -1932,23 +1932,23 @@
     },
     "point_calibration": {
       "GKP": {
-        "intercept": 2.164,
+        "intercept": 2.1567,
         "slope": 0.025,
         "samples": 25
       },
       "DEF": {
-        "intercept": 1.9577,
+        "intercept": 1.9621,
         "slope": 0.025,
         "samples": 137
       },
       "MID": {
-        "intercept": 1.6162,
-        "slope": 0.0329,
+        "intercept": 1.7428,
+        "slope": 0.0307,
         "samples": 175
       },
       "FWD": {
-        "intercept": 0.163,
-        "slope": 0.0851,
+        "intercept": 0.3276,
+        "slope": 0.0847,
         "samples": 40
       }
     },
