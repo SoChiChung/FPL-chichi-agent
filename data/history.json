@@ -5668,6 +5668,809 @@
       "budget_before": 4.5,
       "budget_after": 4.5,
       "transfer_cost": 0,
+      "actual_transfers": [],
+      "live": {
+        "gw": 13,
+        "status": "live",
+        "points": 0.0,
+        "net_points": 0.0,
+        "transfer_cost": 0,
+        "active_chip": null,
+        "rank": 1467303,
+        "points_source": "fpl_event_live",
+        "rank_source": "fpl_provisional",
+        "rank_checked_at": null,
+        "updated_at": "2026-12-01T23:25:23Z",
+        "played_count": 0,
+        "total_active": 11,
+        "captain_promoted": false,
+        "fixtures_started": 1,
+        "fixtures_finished": 1,
+        "fixtures_total": 10,
+        "players": {
+          "572": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "4": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "112": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "60": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "15": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "40": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "68": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "366": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 2.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "166": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "79": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "379": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 1.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "385": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 0.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "115": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 0.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "124": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 0.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          },
+          "504": {
+            "points": 0.0,
+            "effective_points": 0.0,
+            "minutes": 0,
+            "multiplier": 0.0,
+            "auto_sub": null,
+            "started": false,
+            "finished": false
+          }
+        }
+      }
+    },
+    {
+      "gw": 14,
+      "points": null,
+      "rank": null,
+      "overall_rank": null,
+      "decided_at": "2026-12-01T23:25:28Z",
+      "updated_at": "2026-12-01T23:25:28Z",
+      "decision": {
+        "formation": "343",
+        "captain": {
+          "id": 68,
+          "name": "Tavernier"
+        },
+        "vice": {
+          "id": 166,
+          "name": "N.Jackson"
+        },
+        "starting_xi": [
+          {
+            "id": 385,
+            "name": "Trafford"
+          },
+          {
+            "id": 60,
+            "name": "Hill"
+          },
+          {
+            "id": 115,
+            "name": "De Cuyper"
+          },
+          {
+            "id": 4,
+            "name": "Gabriel"
+          },
+          {
+            "id": 68,
+            "name": "Tavernier"
+          },
+          {
+            "id": 366,
+            "name": "Wirtz"
+          },
+          {
+            "id": 124,
+            "name": "Groß"
+          },
+          {
+            "id": 15,
+            "name": "Ødegaard"
+          },
+          {
+            "id": 79,
+            "name": "Evanilson"
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson"
+          },
+          {
+            "id": 379,
+            "name": "Isak"
+          }
+        ],
+        "bench": [
+          {
+            "id": 112,
+            "name": "Van Hecke"
+          },
+          {
+            "id": 504,
+            "name": "Vuskovic"
+          },
+          {
+            "id": 40,
+            "name": "Rogers"
+          },
+          {
+            "id": 572,
+            "name": "Tzolakis"
+          }
+        ],
+        "squad": [],
+        "squad_source": {
+          "type": "auto_pick",
+          "gw": 13
+        },
+        "transfer_status": "limited",
+        "free_transfers": 2,
+        "recommended_transfers": [
+          {
+            "out": {
+              "id": 40,
+              "name": "Rogers",
+              "pos": "MID",
+              "price": 7.8,
+              "market_score": 31.62,
+              "now_price": 8.2,
+              "five_gw_points": 19.03
+            },
+            "in": {
+              "id": 86,
+              "name": "Lewis-Potter",
+              "pos": "MID",
+              "price": 5.5,
+              "market_score": 17.87,
+              "five_gw_points": 24.05
+            },
+            "market_gap": 5.02,
+            "hit_cost": 0,
+            "reason": "未来 5 轮预计增加 5.02 分"
+          },
+          {
+            "out": {
+              "id": 379,
+              "name": "Isak",
+              "pos": "FWD",
+              "price": 9.4,
+              "market_score": 35.47,
+              "now_price": 9.5,
+              "five_gw_points": 24.46
+            },
+            "in": {
+              "id": 411,
+              "name": "Haaland",
+              "pos": "FWD",
+              "price": 15.7,
+              "market_score": 62.34,
+              "five_gw_points": 27.55
+            },
+            "market_gap": 3.09,
+            "hit_cost": 0,
+            "reason": "未来 5 轮预计增加 3.09 分"
+          }
+        ],
+        "chip_plan": {
+          "target_gw": 14,
+          "available": {
+            "wildcard": false,
+            "free_hit": true,
+            "bench_boost": false,
+            "triple_captain": true
+          },
+          "used_chips": {
+            "bench_boost": 11,
+            "wildcard": 12
+          },
+          "season_half": 1,
+          "guarantee": {
+            "active": false,
+            "mode": "normal",
+            "remaining_gws": 6,
+            "available_chip_count": 2,
+            "start_gw": 16,
+            "message": ""
+          },
+          "chip_already_used_this_gw": false,
+          "current_recommendation": null,
+          "planning_horizon": 8,
+          "plan": [
+            {
+              "chip": "wildcard",
+              "name": "Wildcard",
+              "status": "used",
+              "used_gw": 12,
+              "target_gw": null,
+              "reason": "GW12 已使用（GW1–19 每半程各一张）"
+            },
+            {
+              "chip": "free_hit",
+              "name": "Free Hit",
+              "status": "available",
+              "target_gw": 17,
+              "reason": "关注 GW17 前后的强强对话扎堆轮次临时换阵冲分"
+            },
+            {
+              "chip": "bench_boost",
+              "name": "Bench Boost",
+              "status": "used",
+              "used_gw": 11,
+              "target_gw": null,
+              "reason": "GW11 已使用（GW1–19 每半程各一张）"
+            },
+            {
+              "chip": "triple_captain",
+              "name": "Triple Captain",
+              "status": "available",
+              "target_gw": 14,
+              "reason": "上半程暂无双赛，锁定 GW14 Tavernier 主场优势赛程（单轮预计 7.0 分）"
+            }
+          ],
+          "chip_sequence": [
+            "triple_captain",
+            "free_hit"
+          ],
+          "windows": {
+            "double_gameweeks": [],
+            "blank_gameweeks": []
+          },
+          "signals": {
+            "bench_score": 206.45,
+            "bench_xp": 18.88,
+            "wildcard_five_gw_gain": null,
+            "captain_score": 96.17,
+            "captain_xp": 6.99,
+            "captain_fixture_count": 1,
+            "captain_fixture_difficulty": 2.0,
+            "free_hit_net_gain": 6.37,
+            "free_hit_risk_adjusted_gain": 6.37,
+            "free_hit_required_gain": 8.0,
+            "free_hit_confidence": 1.0
+          }
+        },
+        "recommended_chip": null,
+        "transfer_package": {
+          "gain": 4.51,
+          "five_gw_before": 320.26,
+          "five_gw_after": 324.77,
+          "five_gw_net_gain": 4.51,
+          "per_gw_average_before": 64.05,
+          "per_gw_average_after": 64.95,
+          "per_gw_average_net_gain": 0.9,
+          "hit_cost": 0.0,
+          "projection_before": {
+            "rounds": [
+              {
+                "gw": 14,
+                "points": 64.52,
+                "xi": [
+                  385,
+                  60,
+                  115,
+                  4,
+                  112,
+                  68,
+                  124,
+                  15,
+                  366,
+                  79,
+                  166
+                ],
+                "captain": 68
+              },
+              {
+                "gw": 15,
+                "points": 61.28,
+                "xi": [
+                  572,
+                  112,
+                  115,
+                  4,
+                  504,
+                  366,
+                  124,
+                  15,
+                  68,
+                  379,
+                  166
+                ],
+                "captain": 366
+              },
+              {
+                "gw": 16,
+                "points": 70.08,
+                "xi": [
+                  385,
+                  115,
+                  60,
+                  504,
+                  4,
+                  68,
+                  124,
+                  366,
+                  15,
+                  79,
+                  379
+                ],
+                "captain": 68
+              },
+              {
+                "gw": 17,
+                "points": 62.43,
+                "xi": [
+                  385,
+                  4,
+                  112,
+                  115,
+                  504,
+                  366,
+                  68,
+                  15,
+                  124,
+                  379,
+                  79
+                ],
+                "captain": 366
+              },
+              {
+                "gw": 18,
+                "points": 61.95,
+                "xi": [
+                  385,
+                  4,
+                  60,
+                  112,
+                  115,
+                  68,
+                  366,
+                  124,
+                  15,
+                  79,
+                  379
+                ],
+                "captain": 68
+              }
+            ],
+            "points": 320.26
+          },
+          "projection_after": {
+            "rounds": [
+              {
+                "gw": 14,
+                "points": 64.64,
+                "xi": [
+                  385,
+                  60,
+                  115,
+                  4,
+                  112,
+                  68,
+                  124,
+                  15,
+                  79,
+                  166,
+                  411
+                ],
+                "captain": 68
+              },
+              {
+                "gw": 15,
+                "points": 61.78,
+                "xi": [
+                  572,
+                  112,
+                  115,
+                  4,
+                  504,
+                  366,
+                  124,
+                  15,
+                  86,
+                  411,
+                  166
+                ],
+                "captain": 366
+              },
+              {
+                "gw": 16,
+                "points": 72.12,
+                "xi": [
+                  385,
+                  115,
+                  60,
+                  504,
+                  4,
+                  68,
+                  124,
+                  366,
+                  15,
+                  411,
+                  79
+                ],
+                "captain": 411
+              },
+              {
+                "gw": 17,
+                "points": 63.15,
+                "xi": [
+                  385,
+                  4,
+                  112,
+                  115,
+                  366,
+                  68,
+                  86,
+                  15,
+                  124,
+                  411,
+                  79
+                ],
+                "captain": 366
+              },
+              {
+                "gw": 18,
+                "points": 63.08,
+                "xi": [
+                  385,
+                  4,
+                  60,
+                  112,
+                  115,
+                  68,
+                  366,
+                  86,
+                  124,
+                  411,
+                  79
+                ],
+                "captain": 68
+              }
+            ],
+            "points": 324.77
+          },
+          "gain_multiplier": 1.0,
+          "minimum_hit_return_multiple": 2.0,
+          "calibration_samples": 1,
+          "projection_method": "个人级 xP v2 模型：融合球员 xG/xA 队内份额、点球/定位球角色、2026/27 防守贡献与出场概率曲线，不使用官方 ep_next",
+          "out_count": 2,
+          "total_out_price": 17.2,
+          "total_in_price": 21.2,
+          "budget_before": 4.5,
+          "transfer_cost": 4.0,
+          "budget_after": 0.5,
+          "feasible": true,
+          "point_model_version": 2,
+          "score_base": "fpl_starting_xi_points_with_captain",
+          "point_calibration": {
+            "GKP": {
+              "intercept": 2.3879,
+              "slope": 0.025,
+              "samples": 25
+            },
+            "DEF": {
+              "intercept": 2.0272,
+              "slope": 0.025,
+              "samples": 140
+            },
+            "MID": {
+              "intercept": 2.0339,
+              "slope": 0.0254,
+              "samples": 179
+            },
+            "FWD": {
+              "intercept": 1.2574,
+              "slope": 0.0647,
+              "samples": 40
+            }
+          }
+        },
+        "strategy_snapshot": {
+          "strategy": "market_consensus",
+          "tsb_weight": 0.6,
+          "trend_weight": 0.4,
+          "injury_threshold": 75,
+          "market_gap_threshold": 15,
+          "max_free_transfers": 5,
+          "allow_hits": true,
+          "max_hit_transfers": 2,
+          "minimum_hit_return_multiple": 2.0,
+          "chip_strategy": {
+            "planning_horizon": 8,
+            "season_half_horizon": 19,
+            "wildcard_weak_squad_threshold": 5,
+            "wildcard_min_five_gw_gain": 16.0,
+            "free_hit_weak_player_threshold": 6,
+            "free_hit_fixture_difficulty_threshold": 4,
+            "free_hit_min_net_gain": 8.0,
+            "free_hit_future_window_premium": 2.0,
+            "free_hit_uncertainty_margin": 3.0,
+            "free_hit_opponent_defender_penalty": 0.75,
+            "free_hit_fpljoe_reference_weight": 0.5,
+            "free_hit_beam_width": 512,
+            "bench_boost_score_threshold": 145,
+            "bench_boost_min_bench_xp": 16.0,
+            "bench_boost_min_start_prob": 0.75,
+            "triple_captain_score_threshold": 70,
+            "triple_captain_single_gw_xp_threshold": 7.2,
+            "triple_captain_single_gw_score_threshold": 76,
+            "wildcard_default_lead": 2,
+            "post_wildcard_bench_boost_gap": 1,
+            "post_wildcard_triple_captain_gap": 3,
+            "chip_guarantee_start_gw": 16,
+            "guarantee_priority": [
+              "wildcard",
+              "free_hit",
+              "triple_captain",
+              "bench_boost"
+            ],
+            "priority": [
+              "wildcard",
+              "free_hit",
+              "triple_captain",
+              "bench_boost"
+            ]
+          },
+          "lineup_engine": {
+            "streak_min_points": {
+              "GKP": 6,
+              "DEF": 6,
+              "MID": 5,
+              "FWD": 5
+            },
+            "streak_weights": [
+              4,
+              2,
+              1
+            ],
+            "streak_map": {
+              "000": 0,
+              "001": 14.29,
+              "010": 28.57,
+              "011": 42.86,
+              "100": 57.14,
+              "101": 71.43,
+              "110": 85.71,
+              "111": 100.0
+            },
+            "form_source": "bootstrap_static",
+            "attack_weights": {
+              "projection": 0.6,
+              "form": 0.25,
+              "streak": 0.15
+            },
+            "attack_potential_weights": {
+              "projection": 0.7,
+              "form": 0.2,
+              "streak": 0.1
+            },
+            "lineup_weights": {
+              "GKP": {
+                "clean_sheet": 0.5,
+                "fixture": 0.3,
+                "market": 0.2
+              },
+              "DEF": {
+                "clean_sheet": 0.45,
+                "fixture": 0.25,
+                "attack": 0.1,
+                "market": 0.2
+              },
+              "MID": {
+                "attack": 0.4,
+                "form": 0.2,
+                "fixture": 0.2,
+                "market": 0.2
+              },
+              "FWD": {
+                "attack": 0.5,
+                "form": 0.2,
+                "fixture": 0.1,
+                "market": 0.2
+              }
+            },
+            "captain_weights": {
+              "GKP": {
+                "clean_sheet": 0.5,
+                "market": 0.5
+              },
+              "DEF": {
+                "attack_potential": 0.2,
+                "clean_sheet": 0.5,
+                "fixture": 0.3
+              },
+              "MID": {
+                "attack_potential": 0.9,
+                "market": 0.1
+              },
+              "FWD": {
+                "attack_potential": 0.95,
+                "market": 0.05
+              }
+            },
+            "position_starters_exact": {
+              "GKP": 1
+            },
+            "position_min_starters": {
+              "DEF": 3,
+              "MID": 2,
+              "FWD": 1
+            },
+            "fallback_neutral_score": 50
+          }
+        }
+      },
+      "notes": [
+        {
+          "topic": "squad_source",
+          "detail": "基于最近已锁定 GW13 FPL 真实阵容推演 GW14 决策"
+        },
+        {
+          "topic": "score_source",
+          "detail": "FPL Joe 目标 GW14 选源：projection=odds_market clean_sheet=odds_market fixture=sort_rating"
+        },
+        {
+          "topic": "lineup",
+          "detail": "GW14 最优首发：阵型 343，预计单轮 64.0 分（Total Lineup Score 679.73；替补非门将按优先级排序，门将独立替补）"
+        },
+        {
+          "topic": "captain",
+          "player": "Tavernier",
+          "detail": "单轮预计 7.0 分 · Captain Score 96.17（首发 11 人中最高；Lineup Score 83.28）"
+        },
+        {
+          "topic": "chip",
+          "detail": "本轮暂不建议开卡；筹码计划已结合剩余半程赛程保留更优窗口"
+        },
+        {
+          "topic": "transfer_status",
+          "detail": "已检测到历史轮次记录，GW14 可用免费转会 2 次"
+        },
+        {
+          "topic": "transfer_out",
+          "player": "Rogers",
+          "detail": "未来 5 轮预计增加 5.02 分"
+        },
+        {
+          "topic": "transfer_in",
+          "player": "Lewis-Potter",
+          "detail": "未来 5 轮个人预估 24.1 分（Market Score 17.87），满足真实售价预算与同队约束"
+        },
+        {
+          "topic": "transfer_out",
+          "player": "Isak",
+          "detail": "未来 5 轮预计增加 3.09 分"
+        },
+        {
+          "topic": "transfer_in",
+          "player": "Haaland",
+          "detail": "未来 5 轮个人预估 27.6 分（Market Score 62.34），满足真实售价预算与同队约束"
+        },
+        {
+          "topic": "external_source",
+          "detail": "FPL Joe 已刷新: 请求 GW14-18 实际 1-14 缺失 [15, 16, 17, 18] 新鲜度 fresh 写入 3 个文件"
+        }
+      ],
+      "metrics": {
+        "team_market_score": 537.41,
+        "captain_market_score": 50.72,
+        "formation_market_score": 427.56,
+        "team_lineup_score": 679.73,
+        "team_projected_points": 64.03,
+        "captain_score": 96.17
+      },
+      "budget_before": 4.5,
+      "budget_after": 0.5,
+      "transfer_cost": 4.0,
       "actual_transfers": []
     }
   ]
