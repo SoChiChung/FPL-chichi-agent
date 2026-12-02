@@ -5680,7 +5680,7 @@
         "points_source": "fpl_event_live",
         "rank_source": "fpl_provisional",
         "rank_checked_at": null,
-        "updated_at": "2026-12-01T23:25:23Z",
+        "updated_at": "2026-12-02T08:27:46Z",
         "played_count": 0,
         "total_active": 11,
         "captain_promoted": false,
@@ -5832,7 +5832,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-01T23:25:28Z",
-      "updated_at": "2026-12-01T23:25:28Z",
+      "updated_at": "2026-12-02T08:27:52Z",
       "decision": {
         "formation": "343",
         "captain": {
@@ -5921,21 +5921,21 @@
               "name": "Rogers",
               "pos": "MID",
               "price": 7.8,
-              "market_score": 31.62,
+              "market_score": 31.56,
               "now_price": 8.2,
-              "five_gw_points": 19.03
+              "five_gw_points": 19.02
             },
             "in": {
               "id": 86,
               "name": "Lewis-Potter",
               "pos": "MID",
               "price": 5.5,
-              "market_score": 17.87,
+              "market_score": 17.21,
               "five_gw_points": 24.05
             },
-            "market_gap": 5.02,
+            "market_gap": 5.03,
             "hit_cost": 0,
-            "reason": "未来 5 轮预计增加 5.02 分"
+            "reason": "未来 5 轮预计增加 5.03 分"
           },
           {
             "out": {
@@ -5943,21 +5943,21 @@
               "name": "Isak",
               "pos": "FWD",
               "price": 9.4,
-              "market_score": 35.47,
+              "market_score": 35.13,
               "now_price": 9.5,
-              "five_gw_points": 24.46
+              "five_gw_points": 24.47
             },
             "in": {
               "id": 411,
               "name": "Haaland",
               "pos": "FWD",
               "price": 15.7,
-              "market_score": 62.34,
+              "market_score": 61.8,
               "five_gw_points": 27.55
             },
-            "market_gap": 3.09,
+            "market_gap": 3.08,
             "hit_cost": 0,
-            "reason": "未来 5 轮预计增加 3.09 分"
+            "reason": "未来 5 轮预计增加 3.08 分"
           }
         ],
         "chip_plan": {
@@ -6025,10 +6025,10 @@
             "blank_gameweeks": []
           },
           "signals": {
-            "bench_score": 206.45,
-            "bench_xp": 18.88,
+            "bench_score": 206.5,
+            "bench_xp": 18.89,
             "wildcard_five_gw_gain": null,
-            "captain_score": 96.17,
+            "captain_score": 96.21,
             "captain_xp": 6.99,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 2.0,
@@ -6041,18 +6041,18 @@
         "recommended_chip": null,
         "transfer_package": {
           "gain": 4.51,
-          "five_gw_before": 320.26,
-          "five_gw_after": 324.77,
+          "five_gw_before": 320.27,
+          "five_gw_after": 324.78,
           "five_gw_net_gain": 4.51,
           "per_gw_average_before": 64.05,
-          "per_gw_average_after": 64.95,
+          "per_gw_average_after": 64.96,
           "per_gw_average_net_gain": 0.9,
           "hit_cost": 0.0,
           "projection_before": {
             "rounds": [
               {
                 "gw": 14,
-                "points": 64.52,
+                "points": 64.53,
                 "xi": [
                   385,
                   60,
@@ -6141,13 +6141,13 @@
                 "captain": 68
               }
             ],
-            "points": 320.26
+            "points": 320.27
           },
           "projection_after": {
             "rounds": [
               {
                 "gw": 14,
-                "points": 64.64,
+                "points": 64.65,
                 "xi": [
                   385,
                   60,
@@ -6236,7 +6236,7 @@
                 "captain": 68
               }
             ],
-            "points": 324.77
+            "points": 324.78
           },
           "gain_multiplier": 1.0,
           "minimum_hit_return_multiple": 2.0,
@@ -6253,23 +6253,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.3879,
+              "intercept": 2.394,
               "slope": 0.025,
               "samples": 25
             },
             "DEF": {
-              "intercept": 2.0272,
+              "intercept": 2.0304,
               "slope": 0.025,
               "samples": 140
             },
             "MID": {
-              "intercept": 2.0339,
-              "slope": 0.0254,
+              "intercept": 2.0455,
+              "slope": 0.0251,
               "samples": 179
             },
             "FWD": {
-              "intercept": 1.2574,
-              "slope": 0.0647,
+              "intercept": 1.2909,
+              "slope": 0.0638,
               "samples": 40
             }
           }
@@ -6420,12 +6420,12 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW14 最优首发：阵型 343，预计单轮 64.0 分（Total Lineup Score 679.73；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW14 最优首发：阵型 343，预计单轮 64.0 分（Total Lineup Score 679.71；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "captain",
           "player": "Tavernier",
-          "detail": "单轮预计 7.0 分 · Captain Score 96.17（首发 11 人中最高；Lineup Score 83.28）"
+          "detail": "单轮预计 7.0 分 · Captain Score 96.21（首发 11 人中最高；Lineup Score 83.27）"
         },
         {
           "topic": "chip",
@@ -6438,22 +6438,22 @@
         {
           "topic": "transfer_out",
           "player": "Rogers",
-          "detail": "未来 5 轮预计增加 5.02 分"
+          "detail": "未来 5 轮预计增加 5.03 分"
         },
         {
           "topic": "transfer_in",
           "player": "Lewis-Potter",
-          "detail": "未来 5 轮个人预估 24.1 分（Market Score 17.87），满足真实售价预算与同队约束"
+          "detail": "未来 5 轮个人预估 24.1 分（Market Score 17.21），满足真实售价预算与同队约束"
         },
         {
           "topic": "transfer_out",
           "player": "Isak",
-          "detail": "未来 5 轮预计增加 3.09 分"
+          "detail": "未来 5 轮预计增加 3.08 分"
         },
         {
           "topic": "transfer_in",
           "player": "Haaland",
-          "detail": "未来 5 轮个人预估 27.6 分（Market Score 62.34），满足真实售价预算与同队约束"
+          "detail": "未来 5 轮个人预估 27.6 分（Market Score 61.80），满足真实售价预算与同队约束"
         },
         {
           "topic": "external_source",
@@ -6461,12 +6461,12 @@
         }
       ],
       "metrics": {
-        "team_market_score": 537.41,
-        "captain_market_score": 50.72,
-        "formation_market_score": 427.56,
-        "team_lineup_score": 679.73,
-        "team_projected_points": 64.03,
-        "captain_score": 96.17
+        "team_market_score": 531.97,
+        "captain_market_score": 50.28,
+        "formation_market_score": 423.35,
+        "team_lineup_score": 679.71,
+        "team_projected_points": 64.04,
+        "captain_score": 96.21
       },
       "budget_before": 4.5,
       "budget_after": 0.5,
