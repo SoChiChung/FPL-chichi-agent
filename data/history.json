@@ -6410,7 +6410,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-05T13:58:50Z",
-      "updated_at": "2026-12-07T16:36:34Z",
+      "updated_at": "2026-12-07T22:27:45Z",
       "decision": {
         "formation": "442",
         "captain": {
@@ -6499,20 +6499,20 @@
               "name": "Barry",
               "pos": "FWD",
               "price": 5.7,
-              "market_score": 28.5,
-              "five_gw_points": 22.61
+              "market_score": 28.65,
+              "five_gw_points": 22.62
             },
             "in": {
               "id": 346,
               "name": "Calvert-Lewin",
               "pos": "FWD",
               "price": 6.3,
-              "market_score": 52.48,
+              "market_score": 52.19,
               "five_gw_points": 27.47
             },
-            "market_gap": 4.86,
+            "market_gap": 4.85,
             "hit_cost": 0,
-            "reason": "未来 5 轮预计增加 4.86 分"
+            "reason": "未来 5 轮预计增加 4.85 分"
           }
         ],
         "chip_plan": {
@@ -6568,7 +6568,7 @@
               "name": "Triple Captain",
               "status": "available",
               "target_gw": 16,
-              "reason": "上半程暂无双赛，锁定 GW16 Haaland 主场优势赛程（单轮预计 7.8 分）"
+              "reason": "上半程暂无双赛，锁定 GW16 Haaland 主场优势赛程（单轮预计 8.1 分）"
             }
           ],
           "chip_sequence": [
@@ -6581,7 +6581,7 @@
               {
                 "gw": 15,
                 "players": 6,
-                "strength": 255.15,
+                "strength": 257.3,
                 "reasons": {
                   "blank": 0,
                   "difficult": 6
@@ -6590,34 +6590,34 @@
             ]
           },
           "signals": {
-            "bench_score": 241.65,
-            "bench_xp": 19.56,
+            "bench_score": 243.91,
+            "bench_xp": 19.73,
             "wildcard_five_gw_gain": null,
-            "captain_score": 92.86,
-            "captain_xp": 5.44,
+            "captain_score": 94.8,
+            "captain_xp": 5.6,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 4.0,
-            "free_hit_net_gain": 2.5,
-            "free_hit_risk_adjusted_gain": 2.5,
+            "free_hit_net_gain": 2.55,
+            "free_hit_risk_adjusted_gain": 2.55,
             "free_hit_required_gain": 8.0,
             "free_hit_confidence": 1.0
           }
         },
         "recommended_chip": null,
         "transfer_package": {
-          "gain": 3.85,
-          "five_gw_before": 331.84,
-          "five_gw_after": 335.69,
-          "five_gw_net_gain": 3.85,
-          "per_gw_average_before": 66.37,
-          "per_gw_average_after": 67.14,
+          "gain": 3.84,
+          "five_gw_before": 333.46,
+          "five_gw_after": 337.3,
+          "five_gw_net_gain": 3.84,
+          "per_gw_average_before": 66.69,
+          "per_gw_average_after": 67.46,
           "per_gw_average_net_gain": 0.77,
           "hit_cost": 0.0,
           "projection_before": {
             "rounds": [
               {
                 "gw": 15,
-                "points": 64.43,
+                "points": 64.6,
                 "xi": [
                   572,
                   115,
@@ -6635,7 +6635,7 @@
               },
               {
                 "gw": 16,
-                "points": 73.2,
+                "points": 73.75,
                 "xi": [
                   385,
                   115,
@@ -6653,7 +6653,7 @@
               },
               {
                 "gw": 17,
-                "points": 63.05,
+                "points": 63.43,
                 "xi": [
                   385,
                   4,
@@ -6667,11 +6667,11 @@
                   411,
                   249
                 ],
-                "captain": 366
+                "captain": 411
               },
               {
                 "gw": 18,
-                "points": 63.45,
+                "points": 63.76,
                 "xi": [
                   385,
                   4,
@@ -6685,11 +6685,11 @@
                   411,
                   79
                 ],
-                "captain": 453
+                "captain": 411
               },
               {
                 "gw": 19,
-                "points": 67.71,
+                "points": 67.92,
                 "xi": [
                   385,
                   4,
@@ -6706,13 +6706,13 @@
                 "captain": 366
               }
             ],
-            "points": 331.84
+            "points": 333.46
           },
           "projection_after": {
             "rounds": [
               {
                 "gw": 15,
-                "points": 64.85,
+                "points": 65.01,
                 "xi": [
                   572,
                   115,
@@ -6730,7 +6730,7 @@
               },
               {
                 "gw": 16,
-                "points": 74.7,
+                "points": 75.25,
                 "xi": [
                   385,
                   115,
@@ -6748,7 +6748,7 @@
               },
               {
                 "gw": 17,
-                "points": 62.84,
+                "points": 63.22,
                 "xi": [
                   385,
                   4,
@@ -6762,11 +6762,11 @@
                   411,
                   346
                 ],
-                "captain": 366
+                "captain": 411
               },
               {
                 "gw": 18,
-                "points": 64.77,
+                "points": 65.08,
                 "xi": [
                   385,
                   4,
@@ -6780,11 +6780,11 @@
                   346,
                   79
                 ],
-                "captain": 453
+                "captain": 411
               },
               {
                 "gw": 19,
-                "points": 68.53,
+                "points": 68.74,
                 "xi": [
                   385,
                   4,
@@ -6801,11 +6801,11 @@
                 "captain": 366
               }
             ],
-            "points": 335.69
+            "points": 337.3
           },
           "gain_multiplier": 1.0,
           "minimum_hit_return_multiple": 2.0,
-          "calibration_samples": 1,
+          "calibration_samples": 2,
           "projection_method": "个人级 xP v2 模型：融合球员 xG/xA 队内份额、点球/定位球角色、2026/27 防守贡献与出场概率曲线，不使用官方 ep_next",
           "out_count": 1,
           "total_out_price": 5.7,
@@ -6818,23 +6818,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.0802,
+              "intercept": 2.0822,
               "slope": 0.025,
               "samples": 25
             },
             "DEF": {
-              "intercept": 1.7046,
+              "intercept": 1.7064,
               "slope": 0.025,
               "samples": 146
             },
             "MID": {
-              "intercept": 1.3808,
-              "slope": 0.0375,
+              "intercept": 1.3985,
+              "slope": 0.0369,
               "samples": 184
             },
             "FWD": {
-              "intercept": 1.6963,
-              "slope": 0.0421,
+              "intercept": 1.7142,
+              "slope": 0.0416,
               "samples": 40
             }
           }
@@ -6985,16 +6985,16 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW15 最优首发：阵型 442，预计单轮 63.5 分（Total Lineup Score 715.43；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW15 最优首发：阵型 442，预计单轮 63.8 分（Total Lineup Score 717.63；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "captain",
           "player": "Haaland",
-          "detail": "单轮预计 5.4 分 · Captain Score 92.86（首发 11 人中最高；Lineup Score 71.37）"
+          "detail": "单轮预计 5.6 分 · Captain Score 94.80（首发 11 人中最高；Lineup Score 73.53）"
         },
         {
           "topic": "chip",
-          "detail": "Free Hit 暂不建议：模型净增经数据可信度调整后为 2.50 分，低于 8.00 分门槛"
+          "detail": "Free Hit 暂不建议：模型净增经数据可信度调整后为 2.55 分，低于 8.00 分门槛"
         },
         {
           "topic": "transfer_status",
@@ -7003,12 +7003,12 @@
         {
           "topic": "transfer_out",
           "player": "Barry",
-          "detail": "未来 5 轮预计增加 4.86 分"
+          "detail": "未来 5 轮预计增加 4.85 分"
         },
         {
           "topic": "transfer_in",
           "player": "Calvert-Lewin",
-          "detail": "未来 5 轮个人预估 27.5 分（Market Score 52.48），满足真实售价预算与同队约束"
+          "detail": "未来 5 轮个人预估 27.5 分（Market Score 52.19），满足真实售价预算与同队约束"
         },
         {
           "topic": "external_source",
@@ -7016,12 +7016,12 @@
         }
       ],
       "metrics": {
-        "team_market_score": 586.11,
-        "captain_market_score": 69.61,
-        "formation_market_score": 468.09,
-        "team_lineup_score": 715.43,
-        "team_projected_points": 63.47,
-        "captain_score": 92.86
+        "team_market_score": 586.23,
+        "captain_market_score": 69.5,
+        "formation_market_score": 468.49,
+        "team_lineup_score": 717.63,
+        "team_projected_points": 63.8,
+        "captain_score": 94.8
       },
       "budget_before": 1.0,
       "budget_after": 0.4,
