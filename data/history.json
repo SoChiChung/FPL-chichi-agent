@@ -6410,7 +6410,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-05T13:58:50Z",
-      "updated_at": "2026-12-09T12:45:22Z",
+      "updated_at": "2026-12-09T18:39:30Z",
       "decision": {
         "formation": "442",
         "captain": {
@@ -6499,20 +6499,20 @@
               "name": "Barry",
               "pos": "FWD",
               "price": 5.7,
-              "market_score": 28.84,
-              "five_gw_points": 22.63
+              "market_score": 28.91,
+              "five_gw_points": 22.62
             },
             "in": {
               "id": 346,
               "name": "Calvert-Lewin",
               "pos": "FWD",
               "price": 6.3,
-              "market_score": 51.06,
+              "market_score": 50.78,
               "five_gw_points": 27.44
             },
-            "market_gap": 4.81,
+            "market_gap": 4.82,
             "hit_cost": 0,
-            "reason": "未来 5 轮预计增加 4.81 分"
+            "reason": "未来 5 轮预计增加 4.82 分"
           }
         ],
         "chip_plan": {
@@ -6581,7 +6581,7 @@
               {
                 "gw": 15,
                 "players": 6,
-                "strength": 258.79,
+                "strength": 258.71,
                 "reasons": {
                   "blank": 0,
                   "difficult": 6
@@ -6590,27 +6590,27 @@
             ]
           },
           "signals": {
-            "bench_score": 245.12,
-            "bench_xp": 19.71,
+            "bench_score": 245.52,
+            "bench_xp": 19.72,
             "wildcard_five_gw_gain": null,
             "captain_score": 95.08,
             "captain_xp": 5.58,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 4.0,
-            "free_hit_net_gain": 2.73,
-            "free_hit_risk_adjusted_gain": 2.73,
+            "free_hit_net_gain": 2.71,
+            "free_hit_risk_adjusted_gain": 2.71,
             "free_hit_required_gain": 8.0,
             "free_hit_confidence": 1.0
           }
         },
         "recommended_chip": null,
         "transfer_package": {
-          "gain": 3.91,
-          "five_gw_before": 330.16,
-          "five_gw_after": 334.07,
-          "five_gw_net_gain": 3.91,
-          "per_gw_average_before": 66.03,
-          "per_gw_average_after": 66.81,
+          "gain": 3.92,
+          "five_gw_before": 330.18,
+          "five_gw_after": 334.1,
+          "five_gw_net_gain": 3.92,
+          "per_gw_average_before": 66.04,
+          "per_gw_average_after": 66.82,
           "per_gw_average_net_gain": 0.78,
           "hit_cost": 0.0,
           "projection_before": {
@@ -6635,7 +6635,7 @@
               },
               {
                 "gw": 16,
-                "points": 72.97,
+                "points": 72.99,
                 "xi": [
                   385,
                   115,
@@ -6706,13 +6706,13 @@
                 "captain": 366
               }
             ],
-            "points": 330.16
+            "points": 330.18
           },
           "projection_after": {
             "rounds": [
               {
                 "gw": 15,
-                "points": 64.34,
+                "points": 64.35,
                 "xi": [
                   572,
                   115,
@@ -6730,7 +6730,7 @@
               },
               {
                 "gw": 16,
-                "points": 74.45,
+                "points": 74.47,
                 "xi": [
                   385,
                   115,
@@ -6801,7 +6801,7 @@
                 "captain": 366
               }
             ],
-            "points": 334.07
+            "points": 334.1
           },
           "gain_multiplier": 1.0,
           "minimum_hit_return_multiple": 2.0,
@@ -6818,23 +6818,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.0806,
+              "intercept": 2.0843,
               "slope": 0.025,
               "samples": 25
             },
             "DEF": {
-              "intercept": 1.7,
+              "intercept": 1.7032,
               "slope": 0.025,
               "samples": 146
             },
             "MID": {
-              "intercept": 1.3247,
+              "intercept": 1.322,
               "slope": 0.0382,
               "samples": 184
             },
             "FWD": {
-              "intercept": 1.709,
-              "slope": 0.0406,
+              "intercept": 1.7048,
+              "slope": 0.0407,
               "samples": 40
             }
           }
@@ -6985,7 +6985,7 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW15 最优首发：阵型 442，预计单轮 63.1 分（Total Lineup Score 714.46；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW15 最优首发：阵型 442，预计单轮 63.1 分（Total Lineup Score 714.79；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "captain",
@@ -6994,7 +6994,7 @@
         },
         {
           "topic": "chip",
-          "detail": "Free Hit 暂不建议：模型净增经数据可信度调整后为 2.73 分，低于 8.00 分门槛"
+          "detail": "Free Hit 暂不建议：模型净增经数据可信度调整后为 2.71 分，低于 8.00 分门槛"
         },
         {
           "topic": "transfer_status",
@@ -7003,12 +7003,12 @@
         {
           "topic": "transfer_out",
           "player": "Barry",
-          "detail": "未来 5 轮预计增加 4.81 分"
+          "detail": "未来 5 轮预计增加 4.82 分"
         },
         {
           "topic": "transfer_in",
           "player": "Calvert-Lewin",
-          "detail": "未来 5 轮个人预估 27.4 分（Market Score 51.06），满足真实售价预算与同队约束"
+          "detail": "未来 5 轮个人预估 27.4 分（Market Score 50.78），满足真实售价预算与同队约束"
         },
         {
           "topic": "external_source",
@@ -7016,10 +7016,10 @@
         }
       ],
       "metrics": {
-        "team_market_score": 586.22,
-        "captain_market_score": 69.31,
-        "formation_market_score": 469.57,
-        "team_lineup_score": 714.46,
+        "team_market_score": 586.13,
+        "captain_market_score": 69.29,
+        "formation_market_score": 469.7,
+        "team_lineup_score": 714.79,
         "team_projected_points": 63.13,
         "captain_score": 95.08
       },
