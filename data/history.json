@@ -7026,7 +7026,20 @@
       "budget_before": 1.0,
       "budget_after": 0.4,
       "transfer_cost": 0.6,
-      "actual_transfers": []
+      "actual_transfers": [
+        {
+          "out": {
+            "id": 249,
+            "name": "Barry"
+          },
+          "in": {
+            "id": 346,
+            "name": "Calvert-Lewin"
+          },
+          "time": "2026-12-12T13:14:35.608697Z",
+          "cost": 63
+        }
+      ]
     }
   ]
 }
