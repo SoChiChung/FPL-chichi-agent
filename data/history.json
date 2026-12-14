@@ -7043,29 +7043,29 @@
       "live": {
         "gw": 15,
         "status": "live",
-        "points": 53.0,
-        "net_points": 53.0,
+        "points": 63.0,
+        "net_points": 63.0,
         "transfer_cost": 0,
         "active_chip": null,
         "rank": 4814851,
         "points_source": "fpl_event_live",
         "rank_source": "fpl_provisional",
         "rank_checked_at": null,
-        "updated_at": "2026-12-14T15:37:48Z",
-        "played_count": 9,
+        "updated_at": "2026-12-14T21:55:52Z",
+        "played_count": 11,
         "total_active": 11,
         "captain_promoted": false,
-        "fixtures_started": 9,
+        "fixtures_started": 10,
         "fixtures_finished": 9,
         "fixtures_total": 10,
         "players": {
           "572": {
-            "points": 0.0,
-            "effective_points": 0.0,
-            "minutes": 0,
+            "points": 10.0,
+            "effective_points": 10.0,
+            "minutes": 90,
             "multiplier": 1.0,
             "auto_sub": null,
-            "started": false,
+            "started": true,
             "finished": false
           },
           "4": {
@@ -7101,7 +7101,7 @@
             "minutes": 0,
             "multiplier": 1.0,
             "auto_sub": null,
-            "started": false,
+            "started": true,
             "finished": false
           },
           "124": {
@@ -7203,7 +7203,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-12T20:22:21Z",
-      "updated_at": "2026-12-14T15:37:52Z",
+      "updated_at": "2026-12-14T21:55:57Z",
       "decision": {
         "formation": "442",
         "captain": {
@@ -7310,9 +7310,10 @@
           "chip_already_used_this_gw": false,
           "current_recommendation": {
             "chip": "triple_captain",
+            "name": "Triple Captain",
             "score": 100.0,
-            "reason": "本半程剩余轮次暂无双赛；队长 Haaland 本轮单场预计 8.1 分（Captain Score 100.0），处于半程最佳单赛爆发窗口",
-            "name": "Triple Captain"
+            "reason": "上半程只剩 4 轮、仍有 2 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
+            "safety_net": true
           },
           "planning_horizon": 8,
           "plan": [
@@ -7344,7 +7345,7 @@
               "name": "Triple Captain",
               "status": "available",
               "target_gw": 16,
-              "reason": "上半程暂无双赛，锁定 GW16 Haaland 主场优势赛程（单轮预计 8.1 分）"
+              "reason": "上半程暂无双赛，锁定 GW16 Haaland 主场优势赛程（单轮预计 7.7 分）"
             }
           ],
           "chip_sequence": [
@@ -7356,39 +7357,40 @@
             "blank_gameweeks": []
           },
           "signals": {
-            "bench_score": 276.85,
+            "bench_score": 278.64,
             "bench_xp": 22.55,
             "wildcard_five_gw_gain": null,
             "captain_score": 100.0,
-            "captain_xp": 8.05,
+            "captain_xp": 7.66,
             "captain_fixture_count": 1,
-            "captain_fixture_difficulty": 2.0,
-            "free_hit_net_gain": 0.39,
-            "free_hit_risk_adjusted_gain": 0.39,
+            "captain_fixture_difficulty": 3.0,
+            "free_hit_net_gain": 0.64,
+            "free_hit_risk_adjusted_gain": 0.64,
             "free_hit_required_gain": 8.0,
             "free_hit_confidence": 1.0
           }
         },
         "recommended_chip": {
           "chip": "triple_captain",
+          "name": "Triple Captain",
           "score": 100.0,
-          "reason": "本半程剩余轮次暂无双赛；队长 Haaland 本轮单场预计 8.1 分（Captain Score 100.0），处于半程最佳单赛爆发窗口",
-          "name": "Triple Captain"
+          "reason": "上半程只剩 4 轮、仍有 2 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
+          "safety_net": true
         },
         "transfer_package": {
           "gain": 0.0,
-          "five_gw_before": 334.51,
-          "five_gw_after": 334.51,
+          "five_gw_before": 333.54,
+          "five_gw_after": 333.54,
           "five_gw_net_gain": 0.0,
-          "per_gw_average_before": 66.9,
-          "per_gw_average_after": 66.9,
+          "per_gw_average_before": 66.71,
+          "per_gw_average_after": 66.71,
           "per_gw_average_net_gain": 0.0,
           "hit_cost": 0,
           "projection_before": {
             "rounds": [
               {
                 "gw": 16,
-                "points": 75.27,
+                "points": 75.05,
                 "xi": [
                   385,
                   115,
@@ -7406,14 +7408,14 @@
               },
               {
                 "gw": 17,
-                "points": 63.68,
+                "points": 63.61,
                 "xi": [
                   385,
                   4,
                   115,
-                  112,
                   504,
                   60,
+                  112,
                   366,
                   15,
                   124,
@@ -7424,9 +7426,9 @@
               },
               {
                 "gw": 18,
-                "points": 64.27,
+                "points": 64.59,
                 "xi": [
-                  385,
+                  572,
                   4,
                   60,
                   115,
@@ -7442,13 +7444,13 @@
               },
               {
                 "gw": 19,
-                "points": 68.82,
+                "points": 69.64,
                 "xi": [
                   385,
                   4,
                   115,
-                  60,
                   504,
+                  60,
                   366,
                   15,
                   124,
@@ -7460,7 +7462,7 @@
               },
               {
                 "gw": 20,
-                "points": 62.47,
+                "points": 60.65,
                 "xi": [
                   572,
                   4,
@@ -7474,16 +7476,16 @@
                   366,
                   411
                 ],
-                "captain": 411
+                "captain": 4
               }
             ],
-            "points": 334.51
+            "points": 333.54
           },
           "projection_after": {
             "rounds": [
               {
                 "gw": 16,
-                "points": 75.27,
+                "points": 75.05,
                 "xi": [
                   385,
                   115,
@@ -7501,14 +7503,14 @@
               },
               {
                 "gw": 17,
-                "points": 63.68,
+                "points": 63.61,
                 "xi": [
                   385,
                   4,
                   115,
-                  112,
                   504,
                   60,
+                  112,
                   366,
                   15,
                   124,
@@ -7519,9 +7521,9 @@
               },
               {
                 "gw": 18,
-                "points": 64.27,
+                "points": 64.59,
                 "xi": [
-                  385,
+                  572,
                   4,
                   60,
                   115,
@@ -7537,13 +7539,13 @@
               },
               {
                 "gw": 19,
-                "points": 68.82,
+                "points": 69.64,
                 "xi": [
                   385,
                   4,
                   115,
-                  60,
                   504,
+                  60,
                   366,
                   15,
                   124,
@@ -7555,7 +7557,7 @@
               },
               {
                 "gw": 20,
-                "points": 62.47,
+                "points": 60.65,
                 "xi": [
                   572,
                   4,
@@ -7569,10 +7571,10 @@
                   366,
                   411
                 ],
-                "captain": 411
+                "captain": 4
               }
             ],
-            "points": 334.51
+            "points": 333.54
           },
           "gain_multiplier": 1.0,
           "minimum_hit_return_multiple": 2.0,
@@ -7589,23 +7591,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.1111,
+              "intercept": 2.0919,
               "slope": 0.025,
               "samples": 25
             },
             "DEF": {
-              "intercept": 1.7593,
+              "intercept": 1.732,
               "slope": 0.025,
-              "samples": 147
+              "samples": 148
             },
             "MID": {
-              "intercept": 1.504,
-              "slope": 0.0376,
+              "intercept": 1.5021,
+              "slope": 0.0373,
               "samples": 185
             },
             "FWD": {
-              "intercept": 1.1747,
-              "slope": 0.0606,
+              "intercept": 1.171,
+              "slope": 0.0603,
               "samples": 40
             }
           }
@@ -7756,17 +7758,17 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW16 最优首发：阵型 442，预计单轮 75.3 分（Total Lineup Score 820.85；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW16 最优首发：阵型 442，预计单轮 75.0 分（Total Lineup Score 827.05；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "captain",
           "player": "Haaland",
-          "detail": "单轮预计 8.1 分 · Captain Score 100.00（首发 11 人中最高；Lineup Score 95.92）"
+          "detail": "单轮预计 7.7 分 · Captain Score 100.00（首发 11 人中最高；Lineup Score 93.19）"
         },
         {
           "topic": "chip",
           "chip": "triple_captain",
-          "detail": "建议 GW16 使用 Triple Captain：本半程剩余轮次暂无双赛；队长 Haaland 本轮单场预计 8.1 分（Captain Score 100.0），处于半程最佳单赛爆发窗口"
+          "detail": "建议 GW16 使用 Triple Captain：上半程只剩 4 轮、仍有 2 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。"
         },
         {
           "topic": "transfer_status",
@@ -7774,7 +7776,7 @@
         },
         {
           "topic": "no_transfer",
-          "detail": "当前首发健康，最优转会未来 5 轮仅净增 1.36 分（低于攒卡门槛 3.5 分），建议保留免费转会滚存至下轮联动发力"
+          "detail": "当前首发健康，最优转会未来 5 轮仅净增 1.43 分（低于攒卡门槛 3.5 分），建议保留免费转会滚存至下轮联动发力"
         },
         {
           "topic": "external_source",
@@ -7782,11 +7784,11 @@
         }
       ],
       "metrics": {
-        "team_market_score": 687.36,
-        "captain_market_score": 75.03,
-        "formation_market_score": 541.25,
-        "team_lineup_score": 820.85,
-        "team_projected_points": 75.27,
+        "team_market_score": 696.82,
+        "captain_market_score": 75.47,
+        "formation_market_score": 551.03,
+        "team_lineup_score": 827.05,
+        "team_projected_points": 75.05,
         "captain_score": 100.0
       },
       "budget_before": 0.4,
