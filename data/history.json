@@ -6406,9 +6406,9 @@
     },
     {
       "gw": 15,
-      "points": null,
-      "rank": null,
-      "overall_rank": null,
+      "points": 71,
+      "rank": 2108330,
+      "overall_rank": 8175360,
       "decided_at": "2026-12-05T13:58:50Z",
       "updated_at": "2026-12-12T02:07:29Z",
       "decision": {
@@ -7040,162 +7040,7 @@
           "cost": 63
         }
       ],
-      "live": {
-        "gw": 15,
-        "status": "live",
-        "points": 71.0,
-        "net_points": 71.0,
-        "transfer_cost": 0,
-        "active_chip": null,
-        "rank": 3004210,
-        "points_source": "fpl_event_live",
-        "rank_source": "fpl_provisional",
-        "rank_checked_at": null,
-        "updated_at": "2026-12-15T06:04:45Z",
-        "played_count": 11,
-        "total_active": 11,
-        "captain_promoted": false,
-        "fixtures_started": 10,
-        "fixtures_finished": 10,
-        "fixtures_total": 10,
-        "players": {
-          "572": {
-            "points": 10.0,
-            "effective_points": 10.0,
-            "minutes": 90,
-            "multiplier": 1.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "4": {
-            "points": 2.0,
-            "effective_points": 2.0,
-            "minutes": 90,
-            "multiplier": 1.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "504": {
-            "points": 4.0,
-            "effective_points": 4.0,
-            "minutes": 90,
-            "multiplier": 1.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "115": {
-            "points": 2.0,
-            "effective_points": 2.0,
-            "minutes": 90,
-            "multiplier": 1.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "112": {
-            "points": 0.0,
-            "effective_points": 0.0,
-            "minutes": 0,
-            "multiplier": 0.0,
-            "auto_sub": "out",
-            "started": true,
-            "finished": true
-          },
-          "124": {
-            "points": 10.0,
-            "effective_points": 10.0,
-            "minutes": 90,
-            "multiplier": 1.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "453": {
-            "points": 3.0,
-            "effective_points": 3.0,
-            "minutes": 75,
-            "multiplier": 1.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "15": {
-            "points": 15.0,
-            "effective_points": 15.0,
-            "minutes": 90,
-            "multiplier": 1.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "366": {
-            "points": 3.0,
-            "effective_points": 3.0,
-            "minutes": 90,
-            "multiplier": 1.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "411": {
-            "points": 6.0,
-            "effective_points": 12.0,
-            "minutes": 90,
-            "multiplier": 2.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "346": {
-            "points": 2.0,
-            "effective_points": 2.0,
-            "minutes": 90,
-            "multiplier": 1.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "385": {
-            "points": 11.0,
-            "effective_points": 0.0,
-            "minutes": 90,
-            "multiplier": 0.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "60": {
-            "points": 8.0,
-            "effective_points": 8.0,
-            "minutes": 90,
-            "multiplier": 1.0,
-            "auto_sub": "in",
-            "started": true,
-            "finished": true
-          },
-          "68": {
-            "points": 2.0,
-            "effective_points": 0.0,
-            "minutes": 71,
-            "multiplier": 0.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          },
-          "79": {
-            "points": 2.0,
-            "effective_points": 0.0,
-            "minutes": 71,
-            "multiplier": 0.0,
-            "auto_sub": null,
-            "started": true,
-            "finished": true
-          }
-        }
-      }
+      "event_transfers_cost": 0
     },
     {
       "gw": 16,
