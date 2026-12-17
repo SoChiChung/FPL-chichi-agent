@@ -7060,7 +7060,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-12T20:22:21Z",
-      "updated_at": "2026-12-17T11:25:27Z",
+      "updated_at": "2026-12-17T15:36:38Z",
       "decision": {
         "formation": "442",
         "captain": {
@@ -7113,14 +7113,14 @@
             "name": "Haaland"
           },
           {
-            "id": 346,
-            "name": "Calvert-Lewin"
+            "id": 79,
+            "name": "Evanilson"
           }
         ],
         "bench": [
           {
-            "id": 79,
-            "name": "Evanilson"
+            "id": 346,
+            "name": "Calvert-Lewin"
           },
           {
             "id": 453,
@@ -7214,15 +7214,15 @@
             "blank_gameweeks": []
           },
           "signals": {
-            "bench_score": 221.97,
-            "bench_xp": 19.28,
+            "bench_score": 221.74,
+            "bench_xp": 19.27,
             "wildcard_five_gw_gain": null,
             "captain_score": 100.0,
             "captain_xp": 7.65,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 3.0,
-            "free_hit_net_gain": 0.67,
-            "free_hit_risk_adjusted_gain": 0.67,
+            "free_hit_net_gain": 1.21,
+            "free_hit_risk_adjusted_gain": 1.21,
             "free_hit_required_gain": 8.0,
             "free_hit_confidence": 1.0
           }
@@ -7236,18 +7236,18 @@
         },
         "transfer_package": {
           "gain": 0.0,
-          "five_gw_before": 333.45,
-          "five_gw_after": 333.45,
+          "five_gw_before": 332.62,
+          "five_gw_after": 332.62,
           "five_gw_net_gain": 0.0,
-          "per_gw_average_before": 66.69,
-          "per_gw_average_after": 66.69,
+          "per_gw_average_before": 66.52,
+          "per_gw_average_after": 66.52,
           "per_gw_average_net_gain": 0.0,
           "hit_cost": 0,
           "projection_before": {
             "rounds": [
               {
                 "gw": 16,
-                "points": 75.01,
+                "points": 74.4,
                 "xi": [
                   385,
                   115,
@@ -7259,13 +7259,13 @@
                   15,
                   366,
                   411,
-                  346
+                  79
                 ],
                 "captain": 411
               },
               {
                 "gw": 17,
-                "points": 63.57,
+                "points": 63.35,
                 "xi": [
                   385,
                   4,
@@ -7336,13 +7336,13 @@
                 "captain": 4
               }
             ],
-            "points": 333.45
+            "points": 332.62
           },
           "projection_after": {
             "rounds": [
               {
                 "gw": 16,
-                "points": 75.01,
+                "points": 74.4,
                 "xi": [
                   385,
                   115,
@@ -7354,13 +7354,13 @@
                   15,
                   366,
                   411,
-                  346
+                  79
                 ],
                 "captain": 411
               },
               {
                 "gw": 17,
-                "points": 63.57,
+                "points": 63.35,
                 "xi": [
                   385,
                   4,
@@ -7431,7 +7431,7 @@
                 "captain": 4
               }
             ],
-            "points": 333.45
+            "points": 332.62
           },
           "gain_multiplier": 1.0,
           "minimum_hit_return_multiple": 2.0,
@@ -7448,23 +7448,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.1057,
+              "intercept": 2.1054,
               "slope": 0.025,
               "samples": 25
             },
             "DEF": {
-              "intercept": 1.7437,
+              "intercept": 1.7438,
               "slope": 0.025,
               "samples": 148
             },
             "MID": {
-              "intercept": 1.5092,
+              "intercept": 1.511,
               "slope": 0.0374,
               "samples": 185
             },
             "FWD": {
-              "intercept": 1.1942,
-              "slope": 0.0602,
+              "intercept": 1.1974,
+              "slope": 0.0601,
               "samples": 40
             }
           }
@@ -7615,12 +7615,12 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW16 最优首发：阵型 442，预计单轮 75.0 分（Total Lineup Score 827.09；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW16 最优首发：阵型 442，预计单轮 74.4 分（Total Lineup Score 821.57；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "captain",
           "player": "Haaland",
-          "detail": "单轮预计 7.7 分 · Captain Score 100.00（首发 11 人中最高；Lineup Score 92.84）"
+          "detail": "单轮预计 7.7 分 · Captain Score 100.00（首发 11 人中最高；Lineup Score 92.83）"
         },
         {
           "topic": "chip",
@@ -7633,7 +7633,12 @@
         },
         {
           "topic": "no_transfer",
-          "detail": "当前首发健康，最优转会未来 5 轮仅净增 1.37 分（低于攒卡门槛 3.5 分），建议保留免费转会滚存至下轮联动发力"
+          "player": "Calvert-Lewin",
+          "detail": "状态 d 非 available，但未找到更优的同位置健康替代者，暂不换出"
+        },
+        {
+          "topic": "no_transfer",
+          "detail": "当前首发健康，最优转会未来 5 轮仅净增 1.05 分（低于攒卡门槛 3.5 分），建议保留免费转会滚存至下轮联动发力"
         },
         {
           "topic": "external_source",
@@ -7641,11 +7646,11 @@
         }
       ],
       "metrics": {
-        "team_market_score": 663.32,
-        "captain_market_score": 72.44,
-        "formation_market_score": 537.0,
-        "team_lineup_score": 827.09,
-        "team_projected_points": 75.01,
+        "team_market_score": 660.75,
+        "captain_market_score": 72.2,
+        "formation_market_score": 533.2,
+        "team_lineup_score": 821.57,
+        "team_projected_points": 74.4,
         "captain_score": 100.0
       },
       "budget_before": 0.4,
