@@ -5,15 +5,14 @@
     "source": "fpljoe",
     "competition": "premier-league",
     "season": "2026-27",
-    "retrieved_at": "2026-12-20T10:32:51Z",
-    "source_updated_at": "2026-12-20T10:30:51Z",
+    "retrieved_at": "2026-12-20T15:01:37Z",
+    "source_updated_at": "2026-12-20T14:55:49Z",
     "requested_gameweek_start": 17,
     "requested_gameweek_end": 21,
     "actual_gameweek_min": 1,
-    "actual_gameweek_max": 17,
+    "actual_gameweek_max": 19,
     "missing_gameweeks": [
       18,
-      19,
       20,
       21
     ],
@@ -36,7 +35,8 @@
         14,
         15,
         16,
-        17
+        17,
+        19
       ],
       "elevenify": [
         1,
@@ -105,8 +105,8 @@
       "fpl_home_team_name": "Everton",
       "fpl_away_team_id": 20,
       "fpl_away_team_name": "Sunderland",
-      "home_clean_sheet_probability": 0.40003137681847833,
-      "away_clean_sheet_probability": 0.2107384297327509,
+      "home_clean_sheet_probability": 0.4099907246726513,
+      "away_clean_sheet_probability": 0.20250190058639772,
       "home_clean_sheet_elevenify": 0.34,
       "away_clean_sheet_elevenify": 0.24
     },
@@ -119,8 +119,8 @@
       "fpl_home_team_name": "Fulham",
       "fpl_away_team_id": 5,
       "fpl_away_team_name": "Brighton",
-      "home_clean_sheet_probability": 0.18749779561175567,
-      "away_clean_sheet_probability": 0.31022024686520866,
+      "home_clean_sheet_probability": 0.18716949383965092,
+      "away_clean_sheet_probability": 0.31028125740862855,
       "home_clean_sheet_elevenify": 0.21,
       "away_clean_sheet_elevenify": 0.28
     },
@@ -133,8 +133,8 @@
       "fpl_home_team_name": "Ipswich",
       "fpl_away_team_id": 4,
       "fpl_away_team_name": "Brentford",
-      "home_clean_sheet_probability": 0.15736082926746806,
-      "away_clean_sheet_probability": 0.3079628870026816,
+      "home_clean_sheet_probability": 0.15751874492131335,
+      "away_clean_sheet_probability": 0.3082046174969211,
       "home_clean_sheet_elevenify": 0.16,
       "away_clean_sheet_elevenify": 0.32
     },
@@ -147,8 +147,8 @@
       "fpl_home_team_name": "Spurs",
       "fpl_away_team_id": 3,
       "fpl_away_team_name": "Bournemouth",
-      "home_clean_sheet_probability": 0.2902730389966676,
-      "away_clean_sheet_probability": 0.19833745805457348,
+      "home_clean_sheet_probability": 0.28984843337903826,
+      "away_clean_sheet_probability": 0.1986280071456778,
       "home_clean_sheet_elevenify": 0.27,
       "away_clean_sheet_elevenify": 0.25
     },
@@ -161,8 +161,8 @@
       "fpl_home_team_name": "Hull City",
       "fpl_away_team_id": 14,
       "fpl_away_team_name": "Liverpool",
-      "home_clean_sheet_probability": 0.12902985361489522,
-      "away_clean_sheet_probability": 0.37027119303760314,
+      "home_clean_sheet_probability": 0.12896346635697836,
+      "away_clean_sheet_probability": 0.3704617996480313,
       "home_clean_sheet_elevenify": 0.11,
       "away_clean_sheet_elevenify": 0.37
     },
@@ -175,8 +175,8 @@
       "fpl_home_team_name": "Newcastle",
       "fpl_away_team_id": 15,
       "fpl_away_team_name": "Man City",
-      "home_clean_sheet_probability": 0.14189579774350025,
-      "away_clean_sheet_probability": 0.27431969804843026,
+      "home_clean_sheet_probability": 0.1421857795562422,
+      "away_clean_sheet_probability": 0.27376023476342964,
       "home_clean_sheet_elevenify": 0.13,
       "away_clean_sheet_elevenify": 0.27
     },
@@ -189,8 +189,8 @@
       "fpl_home_team_name": "Coventry City",
       "fpl_away_team_id": 6,
       "fpl_away_team_name": "Chelsea",
-      "home_clean_sheet_probability": 0.13493434206517443,
-      "away_clean_sheet_probability": 0.30434869201198456,
+      "home_clean_sheet_probability": 0.13500651823269033,
+      "away_clean_sheet_probability": 0.30418598340750047,
       "home_clean_sheet_elevenify": 0.13,
       "away_clean_sheet_elevenify": 0.32
     },
@@ -203,8 +203,8 @@
       "fpl_home_team_name": "Man Utd",
       "fpl_away_team_id": 18,
       "fpl_away_team_name": "Nott'm Forest",
-      "home_clean_sheet_probability": 0.2964464721874408,
-      "away_clean_sheet_probability": 0.203544580450018,
+      "home_clean_sheet_probability": 0.2965639384165093,
+      "away_clean_sheet_probability": 0.2034808897887196,
       "home_clean_sheet_elevenify": 0.26,
       "away_clean_sheet_elevenify": 0.18
     },
@@ -217,8 +217,8 @@
       "fpl_home_team_name": "Crystal Palace",
       "fpl_away_team_id": 1,
       "fpl_away_team_name": "Arsenal",
-      "home_clean_sheet_probability": 0.11004174077636436,
-      "away_clean_sheet_probability": 0.3966445101588442,
+      "home_clean_sheet_probability": 0.11008266153394845,
+      "away_clean_sheet_probability": 0.3964970664686108,
       "home_clean_sheet_elevenify": 0.12,
       "away_clean_sheet_elevenify": 0.43
     },
@@ -455,8 +455,8 @@
       "fpl_home_team_name": "Sunderland",
       "fpl_away_team_id": 11,
       "fpl_away_team_name": "Hull City",
-      "home_clean_sheet_probability": null,
-      "away_clean_sheet_probability": null,
+      "home_clean_sheet_probability": 0.3938096578607042,
+      "away_clean_sheet_probability": 0.2423220282294644,
       "home_clean_sheet_elevenify": 0.35,
       "away_clean_sheet_elevenify": 0.2
     },
