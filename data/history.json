@@ -7694,7 +7694,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-19T14:52:08Z",
-      "updated_at": "2026-12-25T16:13:40Z",
+      "updated_at": "2026-12-25T21:48:15Z",
       "decision": {
         "formation": "442",
         "captain": {
@@ -7843,15 +7843,15 @@
             "blank_gameweeks": []
           },
           "signals": {
-            "bench_score": 208.38,
-            "bench_xp": 18.8,
+            "bench_score": 208.24,
+            "bench_xp": 18.81,
             "wildcard_five_gw_gain": null,
-            "captain_score": 96.25,
-            "captain_xp": 7.02,
+            "captain_score": 95.38,
+            "captain_xp": 6.99,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 3.0,
-            "free_hit_net_gain": 1.09,
-            "free_hit_risk_adjusted_gain": 1.09,
+            "free_hit_net_gain": 0.98,
+            "free_hit_risk_adjusted_gain": 0.98,
             "free_hit_required_gain": 5.5,
             "free_hit_confidence": 1.0
           }
@@ -7859,18 +7859,18 @@
         "recommended_chip": null,
         "transfer_package": {
           "gain": 0.0,
-          "five_gw_before": 337.22,
-          "five_gw_after": 337.22,
+          "five_gw_before": 337.4,
+          "five_gw_after": 337.4,
           "five_gw_net_gain": 0.0,
-          "per_gw_average_before": 67.44,
-          "per_gw_average_after": 67.44,
+          "per_gw_average_before": 67.48,
+          "per_gw_average_after": 67.48,
           "per_gw_average_net_gain": 0.0,
           "hit_cost": 0,
           "projection_before": {
             "rounds": [
               {
                 "gw": 17,
-                "points": 65.91,
+                "points": 66.09,
                 "xi": [
                   385,
                   115,
@@ -7878,8 +7878,8 @@
                   504,
                   112,
                   124,
-                  15,
                   366,
+                  15,
                   453,
                   411,
                   346
@@ -7959,13 +7959,13 @@
                 "captain": 411
               }
             ],
-            "points": 337.22
+            "points": 337.4
           },
           "projection_after": {
             "rounds": [
               {
                 "gw": 17,
-                "points": 65.91,
+                "points": 66.09,
                 "xi": [
                   385,
                   115,
@@ -7973,8 +7973,8 @@
                   504,
                   112,
                   124,
-                  15,
                   366,
+                  15,
                   453,
                   411,
                   346
@@ -8054,7 +8054,7 @@
                 "captain": 411
               }
             ],
-            "points": 337.22
+            "points": 337.4
           },
           "gain_multiplier": 0.95,
           "minimum_hit_return_multiple": 2.0,
@@ -8071,23 +8071,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.1067,
+              "intercept": 2.1147,
               "slope": 0.025,
               "samples": 25
             },
             "DEF": {
-              "intercept": 1.8134,
+              "intercept": 1.821,
               "slope": 0.025,
               "samples": 148
             },
             "MID": {
-              "intercept": 1.4358,
-              "slope": 0.0399,
+              "intercept": 1.4069,
+              "slope": 0.0408,
               "samples": 187
             },
             "FWD": {
-              "intercept": 1.3196,
-              "slope": 0.0581,
+              "intercept": 1.2668,
+              "slope": 0.0597,
               "samples": 41
             }
           }
@@ -8238,12 +8238,12 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW17 最优首发：阵型 442，预计单轮 65.9 分（Total Lineup Score 699.51；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW17 最优首发：阵型 442，预计单轮 66.1 分（Total Lineup Score 700.71；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "captain",
           "player": "Haaland",
-          "detail": "单轮预计 7.0 分 · Captain Score 96.25（首发 11 人中最高；Lineup Score 83.46）"
+          "detail": "单轮预计 7.0 分 · Captain Score 95.38（首发 11 人中最高；Lineup Score 82.79）"
         },
         {
           "topic": "chip",
@@ -8255,7 +8255,7 @@
         },
         {
           "topic": "no_transfer",
-          "detail": "当前首发健康，最优转会未来 5 轮仅净增 2.10 分（低于攒卡门槛 3.5 分），建议保留免费转会滚存至下轮联动发力"
+          "detail": "当前首发健康，最优转会未来 5 轮仅净增 2.09 分（低于攒卡门槛 3.5 分），建议保留免费转会滚存至下轮联动发力"
         },
         {
           "topic": "external_source",
@@ -8263,12 +8263,12 @@
         }
       ],
       "metrics": {
-        "team_market_score": 633.01,
-        "captain_market_score": 72.34,
-        "formation_market_score": 525.66,
-        "team_lineup_score": 699.51,
-        "team_projected_points": 65.91,
-        "captain_score": 96.25
+        "team_market_score": 630.48,
+        "captain_market_score": 72.14,
+        "formation_market_score": 524.0,
+        "team_lineup_score": 700.71,
+        "team_projected_points": 66.09,
+        "captain_score": 95.38
       },
       "budget_before": 0.4,
       "budget_after": 0.4,
