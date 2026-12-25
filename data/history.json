@@ -7694,7 +7694,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-19T14:52:08Z",
-      "updated_at": "2026-12-24T21:49:08Z",
+      "updated_at": "2026-12-25T02:08:25Z",
       "decision": {
         "formation": "442",
         "captain": {
@@ -7843,15 +7843,15 @@
             "blank_gameweeks": []
           },
           "signals": {
-            "bench_score": 208.16,
+            "bench_score": 208.13,
             "bench_xp": 18.78,
             "wildcard_five_gw_gain": null,
-            "captain_score": 96.17,
-            "captain_xp": 7.03,
+            "captain_score": 96.19,
+            "captain_xp": 7.04,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 3.0,
-            "free_hit_net_gain": 0.74,
-            "free_hit_risk_adjusted_gain": 0.74,
+            "free_hit_net_gain": 0.75,
+            "free_hit_risk_adjusted_gain": 0.75,
             "free_hit_required_gain": 5.5,
             "free_hit_confidence": 1.0
           }
@@ -7859,8 +7859,8 @@
         "recommended_chip": null,
         "transfer_package": {
           "gain": 0.0,
-          "five_gw_before": 337.14,
-          "five_gw_after": 337.14,
+          "five_gw_before": 337.17,
+          "five_gw_after": 337.17,
           "five_gw_net_gain": 0.0,
           "per_gw_average_before": 67.43,
           "per_gw_average_after": 67.43,
@@ -7870,7 +7870,7 @@
             "rounds": [
               {
                 "gw": 17,
-                "points": 65.85,
+                "points": 65.88,
                 "xi": [
                   385,
                   115,
@@ -7959,13 +7959,13 @@
                 "captain": 411
               }
             ],
-            "points": 337.14
+            "points": 337.17
           },
           "projection_after": {
             "rounds": [
               {
                 "gw": 17,
-                "points": 65.85,
+                "points": 65.88,
                 "xi": [
                   385,
                   115,
@@ -8054,7 +8054,7 @@
                 "captain": 411
               }
             ],
-            "points": 337.14
+            "points": 337.17
           },
           "gain_multiplier": 0.95,
           "minimum_hit_return_multiple": 2.0,
@@ -8071,22 +8071,22 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.1061,
+              "intercept": 2.1058,
               "slope": 0.025,
               "samples": 25
             },
             "DEF": {
-              "intercept": 1.8138,
+              "intercept": 1.8135,
               "slope": 0.025,
               "samples": 148
             },
             "MID": {
               "intercept": 1.4198,
-              "slope": 0.0409,
+              "slope": 0.0408,
               "samples": 187
             },
             "FWD": {
-              "intercept": 1.3123,
+              "intercept": 1.3121,
               "slope": 0.059,
               "samples": 41
             }
@@ -8238,12 +8238,12 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW17 最优首发：阵型 442，预计单轮 65.8 分（Total Lineup Score 697.07；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW17 最优首发：阵型 442，预计单轮 65.9 分（Total Lineup Score 697.27；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "captain",
           "player": "Haaland",
-          "detail": "单轮预计 7.0 分 · Captain Score 96.17（首发 11 人中最高；Lineup Score 83.46）"
+          "detail": "单轮预计 7.0 分 · Captain Score 96.19（首发 11 人中最高；Lineup Score 83.56）"
         },
         {
           "topic": "chip",
@@ -8263,12 +8263,12 @@
         }
       ],
       "metrics": {
-        "team_market_score": 627.93,
-        "captain_market_score": 71.98,
-        "formation_market_score": 520.44,
-        "team_lineup_score": 697.07,
-        "team_projected_points": 65.85,
-        "captain_score": 96.17
+        "team_market_score": 629.07,
+        "captain_market_score": 72.06,
+        "formation_market_score": 521.53,
+        "team_lineup_score": 697.27,
+        "team_projected_points": 65.88,
+        "captain_score": 96.19
       },
       "budget_before": 0.4,
       "budget_after": 0.4,
