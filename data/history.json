@@ -8963,20 +8963,20 @@
       "live": {
         "gw": 18,
         "status": "live",
-        "points": 27.0,
-        "net_points": 27.0,
+        "points": 50.0,
+        "net_points": 50.0,
         "transfer_cost": 0,
         "active_chip": null,
         "rank": 831969,
         "points_source": "fpl_event_live",
         "rank_source": "fpl_provisional",
         "rank_checked_at": null,
-        "updated_at": "2026-12-30T16:48:24Z",
-        "played_count": 6,
+        "updated_at": "2026-12-30T22:39:40Z",
+        "played_count": 11,
         "total_active": 11,
         "captain_promoted": false,
-        "fixtures_started": 3,
-        "fixtures_finished": 3,
+        "fixtures_started": 10,
+        "fixtures_finished": 10,
         "fixtures_total": 10,
         "players": {
           "385": {
@@ -8989,13 +8989,13 @@
             "finished": true
           },
           "4": {
-            "points": 0.0,
-            "effective_points": 0.0,
-            "minutes": 0,
+            "points": 2.0,
+            "effective_points": 2.0,
+            "minutes": 90,
             "multiplier": 1.0,
             "auto_sub": null,
-            "started": false,
-            "finished": false
+            "started": true,
+            "finished": true
           },
           "504": {
             "points": 4.0,
@@ -9018,11 +9018,11 @@
           "60": {
             "points": 0.0,
             "effective_points": 0.0,
-            "minutes": 0,
+            "minutes": 44,
             "multiplier": 1.0,
             "auto_sub": null,
-            "started": false,
-            "finished": false
+            "started": true,
+            "finished": true
           },
           "124": {
             "points": 5.0,
@@ -9034,31 +9034,31 @@
             "finished": true
           },
           "15": {
-            "points": 0.0,
-            "effective_points": 0.0,
-            "minutes": 0,
+            "points": 4.0,
+            "effective_points": 4.0,
+            "minutes": 90,
             "multiplier": 1.0,
             "auto_sub": null,
-            "started": false,
-            "finished": false
+            "started": true,
+            "finished": true
           },
           "453": {
-            "points": 0.0,
-            "effective_points": 0.0,
-            "minutes": 0,
+            "points": 15.0,
+            "effective_points": 15.0,
+            "minutes": 90,
             "multiplier": 1.0,
             "auto_sub": null,
-            "started": false,
-            "finished": false
+            "started": true,
+            "finished": true
           },
           "166": {
-            "points": 0.0,
-            "effective_points": 0.0,
-            "minutes": 0,
+            "points": 2.0,
+            "effective_points": 2.0,
+            "minutes": 80,
             "multiplier": 1.0,
             "auto_sub": null,
-            "started": false,
-            "finished": false
+            "started": true,
+            "finished": true
           },
           "346": {
             "points": 6.0,
@@ -9097,22 +9097,22 @@
             "finished": true
           },
           "366": {
-            "points": 0.0,
+            "points": 16.0,
             "effective_points": 0.0,
-            "minutes": 0,
+            "minutes": 90,
             "multiplier": 0.0,
             "auto_sub": null,
-            "started": false,
-            "finished": false
+            "started": true,
+            "finished": true
           },
           "53": {
-            "points": 0.0,
+            "points": 4.0,
             "effective_points": 0.0,
-            "minutes": 0,
+            "minutes": 80,
             "multiplier": 0.0,
             "auto_sub": null,
-            "started": false,
-            "finished": false
+            "started": true,
+            "finished": true
           }
         }
       }
@@ -9123,16 +9123,16 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-29T22:35:14Z",
-      "updated_at": "2026-12-30T16:48:28Z",
+      "updated_at": "2026-12-30T22:39:45Z",
       "decision": {
-        "formation": "433",
+        "formation": "343",
         "captain": {
           "id": 411,
           "name": "Haaland"
         },
         "vice": {
-          "id": 124,
-          "name": "Groß"
+          "id": 366,
+          "name": "Wirtz"
         },
         "starting_xi": [
           {
@@ -9152,8 +9152,8 @@
             "name": "Vuskovic"
           },
           {
-            "id": 60,
-            "name": "Hill"
+            "id": 366,
+            "name": "Wirtz"
           },
           {
             "id": 15,
@@ -9164,8 +9164,8 @@
             "name": "Groß"
           },
           {
-            "id": 366,
-            "name": "Wirtz"
+            "id": 453,
+            "name": "Barnes"
           },
           {
             "id": 411,
@@ -9182,12 +9182,12 @@
         ],
         "bench": [
           {
-            "id": 453,
-            "name": "Barnes"
-          },
-          {
             "id": 53,
             "name": "Manzambi"
+          },
+          {
+            "id": 60,
+            "name": "Hill"
           },
           {
             "id": 112,
@@ -9232,7 +9232,7 @@
           "current_recommendation": {
             "chip": "free_hit",
             "name": "Free Hit",
-            "score": 0.77,
+            "score": 1.99,
             "reason": "上半程只剩 1 轮、仍有 1 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
             "safety_net": true
           },
@@ -9278,15 +9278,15 @@
             "blank_gameweeks": []
           },
           "signals": {
-            "bench_score": 199.17,
-            "bench_xp": 17.37,
+            "bench_score": 210.46,
+            "bench_xp": 18.51,
             "wildcard_five_gw_gain": null,
-            "captain_score": 93.79,
-            "captain_xp": 7.35,
+            "captain_score": 93.08,
+            "captain_xp": 7.37,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 3.0,
-            "free_hit_net_gain": 0.77,
-            "free_hit_risk_adjusted_gain": 0.77,
+            "free_hit_net_gain": 1.99,
+            "free_hit_risk_adjusted_gain": 1.99,
             "free_hit_required_gain": 5.5,
             "free_hit_confidence": 1.0
           }
@@ -9294,7 +9294,7 @@
         "recommended_chip": {
           "chip": "free_hit",
           "name": "Free Hit",
-          "score": 0.77,
+          "score": 1.99,
           "reason": "上半程只剩 1 轮、仍有 1 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
           "safety_net": true
         },
@@ -9324,24 +9324,24 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.1745,
-              "slope": 0.0329,
+              "intercept": 2.2501,
+              "slope": 0.0313,
               "samples": 27
             },
             "DEF": {
-              "intercept": 1.7955,
+              "intercept": 1.7729,
               "slope": 0.025,
-              "samples": 150
+              "samples": 152
             },
             "MID": {
-              "intercept": 1.4836,
-              "slope": 0.0392,
-              "samples": 192
+              "intercept": 1.3899,
+              "slope": 0.0422,
+              "samples": 194
             },
             "FWD": {
-              "intercept": 1.2062,
-              "slope": 0.0647,
-              "samples": 42
+              "intercept": 1.0797,
+              "slope": 0.0672,
+              "samples": 43
             }
           }
         },
@@ -9491,21 +9491,21 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW19 最优首发：阵型 433，预计单轮 70.6 分（Total Lineup Score 752.31；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW19 最优首发：阵型 343，预计单轮 71.3 分（Total Lineup Score 755.89；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "base_captain",
           "player": "Haaland",
-          "detail": "单轮预计 7.3 分 · Captain Score 93.79（首发 11 人中最高；Lineup Score 86.56）"
+          "detail": "单轮预计 7.4 分 · Captain Score 93.08（首发 11 人中最高；Lineup Score 85.12）"
         },
         {
           "topic": "free_hit_captain",
           "player": "Haaland",
-          "detail": "Captain Score 90.72；按 Free Hit 临时阵容重新计算"
+          "detail": "Captain Score 90.00；按 Free Hit 临时阵容重新计算"
         },
         {
           "topic": "free_hit_squad",
-          "detail": "GW19 Free Hit 临时阵容为 433，相较原阵容预计净增 0.77 分；首发对阵后卫冲突 0 组"
+          "detail": "GW19 Free Hit 临时阵容为 352，相较原阵容预计净增 1.99 分；首发对阵后卫冲突 0 组"
         },
         {
           "topic": "chip",
@@ -9522,16 +9522,16 @@
         },
         {
           "topic": "external_source",
-          "detail": "FPL Joe 已刷新: 请求 GW19-23 实际 1-19 缺失 [20, 21, 22, 23] 新鲜度 fresh 写入 3 个文件"
+          "detail": "FPL Joe 已刷新: 请求 GW19-23 实际 1-20 缺失 [21, 22, 23] 新鲜度 fresh 写入 3 个文件"
         }
       ],
       "metrics": {
-        "team_market_score": 673.55,
-        "captain_market_score": 69.74,
-        "formation_market_score": 520.71,
-        "team_lineup_score": 752.31,
-        "team_projected_points": 70.6,
-        "captain_score": 93.79
+        "team_market_score": 650.59,
+        "captain_market_score": 69.47,
+        "formation_market_score": 522.44,
+        "team_lineup_score": 755.89,
+        "team_projected_points": 71.35,
+        "captain_score": 93.08
       },
       "budget_before": 0.0,
       "budget_after": 0.0,
