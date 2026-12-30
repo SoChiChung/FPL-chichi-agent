@@ -8971,7 +8971,7 @@
         "points_source": "fpl_event_live",
         "rank_source": "fpl_provisional",
         "rank_checked_at": null,
-        "updated_at": "2026-12-30T07:53:40Z",
+        "updated_at": "2026-12-30T12:30:14Z",
         "played_count": 6,
         "total_active": 11,
         "captain_promoted": false,
@@ -9123,7 +9123,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-29T22:35:14Z",
-      "updated_at": "2026-12-30T07:53:51Z",
+      "updated_at": "2026-12-30T12:30:20Z",
       "decision": {
         "formation": "433",
         "captain": {
@@ -9232,7 +9232,7 @@
           "current_recommendation": {
             "chip": "free_hit",
             "name": "Free Hit",
-            "score": 0.47,
+            "score": 0.75,
             "reason": "上半程只剩 1 轮、仍有 1 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
             "safety_net": true
           },
@@ -9278,15 +9278,15 @@
             "blank_gameweeks": []
           },
           "signals": {
-            "bench_score": 199.13,
+            "bench_score": 199.16,
             "bench_xp": 17.37,
             "wildcard_five_gw_gain": null,
-            "captain_score": 94.08,
-            "captain_xp": 7.38,
+            "captain_score": 93.83,
+            "captain_xp": 7.35,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 3.0,
-            "free_hit_net_gain": 0.47,
-            "free_hit_risk_adjusted_gain": 0.47,
+            "free_hit_net_gain": 0.75,
+            "free_hit_risk_adjusted_gain": 0.75,
             "free_hit_required_gain": 5.5,
             "free_hit_confidence": 1.0
           }
@@ -9294,7 +9294,7 @@
         "recommended_chip": {
           "chip": "free_hit",
           "name": "Free Hit",
-          "score": 0.47,
+          "score": 0.75,
           "reason": "上半程只剩 1 轮、仍有 1 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
           "safety_net": true
         },
@@ -9324,23 +9324,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.1881,
-              "slope": 0.0326,
+              "intercept": 2.1793,
+              "slope": 0.0327,
               "samples": 27
             },
             "DEF": {
-              "intercept": 1.794,
+              "intercept": 1.7941,
               "slope": 0.025,
               "samples": 150
             },
             "MID": {
-              "intercept": 1.4843,
+              "intercept": 1.4862,
               "slope": 0.0391,
               "samples": 192
             },
             "FWD": {
-              "intercept": 1.2118,
-              "slope": 0.0644,
+              "intercept": 1.2122,
+              "slope": 0.0645,
               "samples": 42
             }
           }
@@ -9491,21 +9491,21 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW19 最优首发：阵型 433，预计单轮 70.7 分（Total Lineup Score 752.99；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW19 最优首发：阵型 433，预计单轮 70.6 分（Total Lineup Score 752.07；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "base_captain",
           "player": "Haaland",
-          "detail": "单轮预计 7.4 分 · Captain Score 94.08（首发 11 人中最高；Lineup Score 86.96）"
+          "detail": "单轮预计 7.3 分 · Captain Score 93.83（首发 11 人中最高；Lineup Score 86.58）"
         },
         {
           "topic": "free_hit_captain",
           "player": "Haaland",
-          "detail": "Captain Score 91.00；按 Free Hit 临时阵容重新计算"
+          "detail": "Captain Score 90.76；按 Free Hit 临时阵容重新计算"
         },
         {
           "topic": "free_hit_squad",
-          "detail": "GW19 Free Hit 临时阵容为 532，相较原阵容预计净增 0.47 分；首发对阵后卫冲突 0 组"
+          "detail": "GW19 Free Hit 临时阵容为 433，相较原阵容预计净增 0.75 分；首发对阵后卫冲突 0 组"
         },
         {
           "topic": "chip",
@@ -9526,12 +9526,12 @@
         }
       ],
       "metrics": {
-        "team_market_score": 672.49,
-        "captain_market_score": 70.02,
-        "formation_market_score": 520.1,
-        "team_lineup_score": 752.99,
-        "team_projected_points": 70.67,
-        "captain_score": 94.08
+        "team_market_score": 671.84,
+        "captain_market_score": 69.76,
+        "formation_market_score": 519.55,
+        "team_lineup_score": 752.07,
+        "team_projected_points": 70.57,
+        "captain_score": 93.83
       },
       "budget_before": 0.0,
       "budget_after": 0.0,
