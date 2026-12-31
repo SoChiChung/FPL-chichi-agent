@@ -8980,7 +8980,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-29T22:35:14Z",
-      "updated_at": "2026-12-31T16:57:55Z",
+      "updated_at": "2026-12-31T22:31:09Z",
       "decision": {
         "formation": "343",
         "captain": {
@@ -9135,10 +9135,10 @@
             "blank_gameweeks": []
           },
           "signals": {
-            "bench_score": 210.65,
+            "bench_score": 210.7,
             "bench_xp": 18.57,
             "wildcard_five_gw_gain": null,
-            "captain_score": 91.04,
+            "captain_score": 91.11,
             "captain_xp": 7.38,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 3.0,
@@ -9181,23 +9181,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.2738,
-              "slope": 0.0312,
+              "intercept": 2.2789,
+              "slope": 0.0311,
               "samples": 27
             },
             "DEF": {
-              "intercept": 1.7924,
+              "intercept": 1.793,
               "slope": 0.025,
               "samples": 152
             },
             "MID": {
-              "intercept": 1.4072,
-              "slope": 0.0421,
+              "intercept": 1.4173,
+              "slope": 0.0417,
               "samples": 194
             },
             "FWD": {
-              "intercept": 1.0945,
-              "slope": 0.0674,
+              "intercept": 1.1389,
+              "slope": 0.0662,
               "samples": 43
             }
           }
@@ -9348,17 +9348,17 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW19 最优首发：阵型 343，预计单轮 71.5 分（Total Lineup Score 753.44；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW19 最优首发：阵型 343，预计单轮 71.5 分（Total Lineup Score 753.5；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "base_captain",
           "player": "Haaland",
-          "detail": "单轮预计 7.4 分 · Captain Score 91.04（首发 11 人中最高；Lineup Score 83.45）"
+          "detail": "单轮预计 7.4 分 · Captain Score 91.11（首发 11 人中最高；Lineup Score 83.47）"
         },
         {
           "topic": "free_hit_captain",
           "player": "Haaland",
-          "detail": "Captain Score 89.72；按 Free Hit 临时阵容重新计算"
+          "detail": "Captain Score 89.79；按 Free Hit 临时阵容重新计算"
         },
         {
           "topic": "free_hit_squad",
@@ -9383,12 +9383,12 @@
         }
       ],
       "metrics": {
-        "team_market_score": 616.48,
-        "captain_market_score": 67.56,
-        "formation_market_score": 500.54,
-        "team_lineup_score": 753.44,
-        "team_projected_points": 71.52,
-        "captain_score": 91.04
+        "team_market_score": 615.71,
+        "captain_market_score": 67.45,
+        "formation_market_score": 500.64,
+        "team_lineup_score": 753.5,
+        "team_projected_points": 71.51,
+        "captain_score": 91.11
       },
       "budget_before": 0.0,
       "budget_after": 0.0,
