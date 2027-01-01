@@ -8980,7 +8980,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2026-12-29T22:35:14Z",
-      "updated_at": "2026-12-31T22:31:09Z",
+      "updated_at": "2027-01-01T03:30:35Z",
       "decision": {
         "formation": "343",
         "captain": {
@@ -9089,7 +9089,7 @@
           "current_recommendation": {
             "chip": "free_hit",
             "name": "Free Hit",
-            "score": 2.09,
+            "score": 1.84,
             "reason": "上半程只剩 1 轮、仍有 1 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
             "safety_net": true
           },
@@ -9142,8 +9142,8 @@
             "captain_xp": 7.38,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 3.0,
-            "free_hit_net_gain": 2.09,
-            "free_hit_risk_adjusted_gain": 2.09,
+            "free_hit_net_gain": 1.84,
+            "free_hit_risk_adjusted_gain": 1.84,
             "free_hit_required_gain": 5.5,
             "free_hit_confidence": 1.0
           }
@@ -9151,7 +9151,7 @@
         "recommended_chip": {
           "chip": "free_hit",
           "name": "Free Hit",
-          "score": 2.09,
+          "score": 1.84,
           "reason": "上半程只剩 1 轮、仍有 1 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
           "safety_net": true
         },
@@ -9181,23 +9181,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.2789,
+              "intercept": 2.2793,
               "slope": 0.0311,
               "samples": 27
             },
             "DEF": {
-              "intercept": 1.793,
+              "intercept": 1.7916,
               "slope": 0.025,
               "samples": 152
             },
             "MID": {
-              "intercept": 1.4173,
-              "slope": 0.0417,
+              "intercept": 1.4236,
+              "slope": 0.0415,
               "samples": 194
             },
             "FWD": {
-              "intercept": 1.1389,
-              "slope": 0.0662,
+              "intercept": 1.1438,
+              "slope": 0.066,
               "samples": 43
             }
           }
@@ -9348,7 +9348,7 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW19 最优首发：阵型 343，预计单轮 71.5 分（Total Lineup Score 753.5；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW19 最优首发：阵型 343，预计单轮 71.5 分（Total Lineup Score 753.77；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "base_captain",
@@ -9362,7 +9362,7 @@
         },
         {
           "topic": "free_hit_squad",
-          "detail": "GW19 Free Hit 临时阵容为 352，相较原阵容预计净增 2.09 分；首发对阵后卫冲突 0 组"
+          "detail": "GW19 Free Hit 临时阵容为 352，相较原阵容预计净增 1.84 分；首发对阵后卫冲突 0 组"
         },
         {
           "topic": "chip",
@@ -9383,11 +9383,11 @@
         }
       ],
       "metrics": {
-        "team_market_score": 615.71,
-        "captain_market_score": 67.45,
-        "formation_market_score": 500.64,
-        "team_lineup_score": 753.5,
-        "team_projected_points": 71.51,
+        "team_market_score": 615.82,
+        "captain_market_score": 67.44,
+        "formation_market_score": 501.09,
+        "team_lineup_score": 753.77,
+        "team_projected_points": 71.5,
         "captain_score": 91.11
       },
       "budget_before": 0.0,
