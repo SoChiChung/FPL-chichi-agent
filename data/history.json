@@ -9502,7 +9502,7 @@
         "points_source": "fpl_event_live",
         "rank_source": "fpl_provisional",
         "rank_checked_at": null,
-        "updated_at": "2027-01-01T23:13:55Z",
+        "updated_at": "2027-01-02T07:43:41Z",
         "played_count": 2,
         "total_active": 11,
         "captain_promoted": false,
@@ -9659,7 +9659,7 @@
       "rank": null,
       "overall_rank": null,
       "decided_at": "2027-01-01T23:14:11Z",
-      "updated_at": "2027-01-01T23:14:11Z",
+      "updated_at": "2027-01-02T07:43:59Z",
       "decision": {
         "formation": "352",
         "captain": {
@@ -9748,7 +9748,7 @@
               "name": "Thiago",
               "pos": "FWD",
               "price": 8.0,
-              "market_score": 9.21,
+              "market_score": 10.16,
               "five_gw_points": 19.3
             },
             "in": {
@@ -9756,12 +9756,12 @@
               "name": "N.Jackson",
               "pos": "FWD",
               "price": 7.0,
-              "market_score": 30.64,
-              "five_gw_points": 27.19
+              "market_score": 31.06,
+              "five_gw_points": 27.2
             },
-            "market_gap": 7.89,
+            "market_gap": 7.9,
             "hit_cost": 0,
-            "reason": "未来 5 轮预计增加 7.89 分"
+            "reason": "未来 5 轮预计增加 7.90 分"
           },
           {
             "out": {
@@ -9769,7 +9769,7 @@
               "name": "Szoboszlai",
               "pos": "MID",
               "price": 6.9,
-              "market_score": 25.91,
+              "market_score": 26.38,
               "five_gw_points": 22.69
             },
             "in": {
@@ -9777,12 +9777,12 @@
               "name": "Barnes",
               "pos": "MID",
               "price": 6.8,
-              "market_score": 42.02,
-              "five_gw_points": 26.7
+              "market_score": 42.61,
+              "five_gw_points": 26.69
             },
-            "market_gap": 4.01,
+            "market_gap": 4.0,
             "hit_cost": 0,
-            "reason": "未来 5 轮预计增加 4.01 分"
+            "reason": "未来 5 轮预计增加 4.00 分"
           }
         ],
         "chip_plan": {
@@ -9807,7 +9807,7 @@
           "current_recommendation": {
             "chip": "wildcard",
             "name": "Wildcard",
-            "score": 5.51,
+            "score": 5.55,
             "reason": "下半程只剩 19 轮、仍有 4 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
             "safety_net": true,
             "follow_up_plan": {
@@ -9862,15 +9862,15 @@
             "blank_gameweeks": []
           },
           "signals": {
-            "bench_score": 104.19,
-            "bench_xp": 9.62,
-            "wildcard_five_gw_gain": 5.51,
-            "captain_score": 84.75,
-            "captain_xp": 5.66,
+            "bench_score": 105.16,
+            "bench_xp": 9.67,
+            "wildcard_five_gw_gain": 5.55,
+            "captain_score": 84.59,
+            "captain_xp": 5.65,
             "captain_fixture_count": 1,
             "captain_fixture_difficulty": 3.0,
-            "free_hit_net_gain": 6.8,
-            "free_hit_risk_adjusted_gain": 6.8,
+            "free_hit_net_gain": 6.75,
+            "free_hit_risk_adjusted_gain": 6.75,
             "free_hit_required_gain": 8.0,
             "free_hit_confidence": 1.0
           }
@@ -9878,7 +9878,7 @@
         "recommended_chip": {
           "chip": "wildcard",
           "name": "Wildcard",
-          "score": 5.51,
+          "score": 5.55,
           "reason": "下半程只剩 19 轮、仍有 4 张筹码可用；进入保底排程，避免筹码过期作废。请在本轮候选中使用。",
           "safety_net": true,
           "follow_up_plan": {
@@ -9892,19 +9892,19 @@
           }
         },
         "transfer_package": {
-          "gain": 8.76,
-          "five_gw_before": 307.91,
-          "five_gw_after": 316.67,
-          "five_gw_net_gain": 8.76,
-          "per_gw_average_before": 61.58,
-          "per_gw_average_after": 63.33,
-          "per_gw_average_net_gain": 1.75,
+          "gain": 8.72,
+          "five_gw_before": 307.97,
+          "five_gw_after": 316.69,
+          "five_gw_net_gain": 8.72,
+          "per_gw_average_before": 61.59,
+          "per_gw_average_after": 63.34,
+          "per_gw_average_net_gain": 1.74,
           "hit_cost": 0.0,
           "projection_before": {
             "rounds": [
               {
                 "gw": 20,
-                "points": 60.22,
+                "points": 60.26,
                 "xi": [
                   1,
                   115,
@@ -9958,7 +9958,7 @@
               },
               {
                 "gw": 23,
-                "points": 61.18,
+                "points": 61.19,
                 "xi": [
                   1,
                   115,
@@ -9976,7 +9976,7 @@
               },
               {
                 "gw": 24,
-                "points": 63.93,
+                "points": 63.94,
                 "xi": [
                   1,
                   115,
@@ -9993,7 +9993,7 @@
                 "captain": 411
               }
             ],
-            "points": 307.91
+            "points": 307.97
           },
           "projection_after": {
             "rounds": [
@@ -10053,7 +10053,7 @@
               },
               {
                 "gw": 23,
-                "points": 62.32,
+                "points": 62.33,
                 "xi": [
                   1,
                   115,
@@ -10071,7 +10071,7 @@
               },
               {
                 "gw": 24,
-                "points": 66.38,
+                "points": 66.39,
                 "xi": [
                   1,
                   115,
@@ -10088,7 +10088,7 @@
                 "captain": 411
               }
             ],
-            "points": 316.67
+            "points": 316.69
           },
           "gain_multiplier": 1.0,
           "minimum_hit_return_multiple": 2.0,
@@ -10105,23 +10105,23 @@
           "score_base": "fpl_starting_xi_points_with_captain",
           "point_calibration": {
             "GKP": {
-              "intercept": 2.5235,
+              "intercept": 2.5256,
               "slope": 0.025,
               "samples": 27
             },
             "DEF": {
-              "intercept": 1.8166,
+              "intercept": 1.8149,
               "slope": 0.025,
               "samples": 152
             },
             "MID": {
-              "intercept": 1.2312,
-              "slope": 0.0458,
+              "intercept": 1.2094,
+              "slope": 0.0463,
               "samples": 194
             },
             "FWD": {
-              "intercept": 1.308,
-              "slope": 0.0546,
+              "intercept": 1.2803,
+              "slope": 0.0553,
               "samples": 43
             }
           }
@@ -10272,12 +10272,12 @@
         },
         {
           "topic": "lineup",
-          "detail": "GW20 最优首发：阵型 352，预计单轮 60.0 分（Total Lineup Score 661.38；替补非门将按优先级排序，门将独立替补）"
+          "detail": "GW20 最优首发：阵型 352，预计单轮 60.1 分（Total Lineup Score 662.47；替补非门将按优先级排序，门将独立替补）"
         },
         {
           "topic": "captain",
           "player": "Groß",
-          "detail": "单轮预计 5.7 分 · Captain Score 84.75（首发 11 人中最高；Lineup Score 67.76）"
+          "detail": "单轮预计 5.7 分 · Captain Score 84.59（首发 11 人中最高；Lineup Score 67.65）"
         },
         {
           "topic": "chip",
@@ -10291,22 +10291,22 @@
         {
           "topic": "transfer_out",
           "player": "Thiago",
-          "detail": "未来 5 轮预计增加 7.89 分"
+          "detail": "未来 5 轮预计增加 7.90 分"
         },
         {
           "topic": "transfer_in",
           "player": "N.Jackson",
-          "detail": "未来 5 轮个人预估 27.2 分（Market Score 30.64），满足真实售价预算与同队约束"
+          "detail": "未来 5 轮个人预估 27.2 分（Market Score 31.06），满足真实售价预算与同队约束"
         },
         {
           "topic": "transfer_out",
           "player": "Szoboszlai",
-          "detail": "未来 5 轮预计增加 4.01 分"
+          "detail": "未来 5 轮预计增加 4.00 分"
         },
         {
           "topic": "transfer_in",
           "player": "Barnes",
-          "detail": "未来 5 轮个人预估 26.7 分（Market Score 42.02），满足真实售价预算与同队约束"
+          "detail": "未来 5 轮个人预估 26.7 分（Market Score 42.61），满足真实售价预算与同队约束"
         },
         {
           "topic": "external_source",
@@ -10314,12 +10314,12 @@
         }
       ],
       "metrics": {
-        "team_market_score": 472.42,
-        "captain_market_score": 43.35,
-        "formation_market_score": 402.73,
-        "team_lineup_score": 661.38,
-        "team_projected_points": 60.03,
-        "captain_score": 84.75
+        "team_market_score": 480.79,
+        "captain_market_score": 43.7,
+        "formation_market_score": 408.42,
+        "team_lineup_score": 662.47,
+        "team_projected_points": 60.06,
+        "captain_score": 84.59
       },
       "budget_before": 0.0,
       "budget_after": 1.1,
