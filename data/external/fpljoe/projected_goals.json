@@ -5,14 +5,13 @@
     "source": "fpljoe",
     "competition": "premier-league",
     "season": "2026-27",
-    "retrieved_at": "2027-01-02T11:54:51Z",
-    "source_updated_at": "2027-01-02T11:50:50Z",
+    "retrieved_at": "2027-01-02T15:58:14Z",
+    "source_updated_at": "2027-01-02T15:55:49Z",
     "requested_gameweek_start": 20,
     "requested_gameweek_end": 24,
     "actual_gameweek_min": 1,
-    "actual_gameweek_max": 20,
+    "actual_gameweek_max": 21,
     "missing_gameweeks": [
-      21,
       22,
       23,
       24
@@ -39,7 +38,8 @@
         17,
         18,
         19,
-        20
+        20,
+        21
       ],
       "elevenify": [
         1,
@@ -94,8 +94,8 @@
       "fpl_home_team_name": "Arsenal",
       "fpl_away_team_id": 4,
       "fpl_away_team_name": "Brentford",
-      "home_projected_goals": 2.0861429628831463,
-      "away_projected_goals": 1.005382471149792,
+      "home_projected_goals": 2.0918186007996127,
+      "away_projected_goals": 1.014334566827598,
       "home_projected_goals_elevenify": 1.97,
       "away_projected_goals_elevenify": 0.95
     },
@@ -108,8 +108,8 @@
       "fpl_home_team_name": "Brighton",
       "fpl_away_team_id": 3,
       "fpl_away_team_name": "Bournemouth",
-      "home_projected_goals": 1.904189872962558,
-      "away_projected_goals": 1.1194071264780394,
+      "home_projected_goals": 1.9030903046425691,
+      "away_projected_goals": 1.1213442333795736,
       "home_projected_goals_elevenify": 1.7,
       "away_projected_goals_elevenify": 1.27
     },
@@ -122,8 +122,8 @@
       "fpl_home_team_name": "Everton",
       "fpl_away_team_id": 2,
       "fpl_away_team_name": "Aston Villa",
-      "home_projected_goals": 1.301105773957918,
-      "away_projected_goals": 1.5624744484253297,
+      "home_projected_goals": 1.303503627904116,
+      "away_projected_goals": 1.5600765944791317,
       "home_projected_goals_elevenify": 1.34,
       "away_projected_goals_elevenify": 1.46
     },
@@ -136,8 +136,8 @@
       "fpl_home_team_name": "Nott'm Forest",
       "fpl_away_team_id": 11,
       "fpl_away_team_name": "Hull City",
-      "home_projected_goals": 1.8607231676200535,
-      "away_projected_goals": 0.8583702944802396,
+      "home_projected_goals": 1.8577802595713302,
+      "away_projected_goals": 0.857696242238053,
       "home_projected_goals_elevenify": 1.91,
       "away_projected_goals_elevenify": 0.93
     },
@@ -150,8 +150,8 @@
       "fpl_home_team_name": "Sunderland",
       "fpl_away_team_id": 14,
       "fpl_away_team_name": "Liverpool",
-      "home_projected_goals": 1.0144232667803088,
-      "away_projected_goals": 1.9222223435938517,
+      "home_projected_goals": 1.0129657775539087,
+      "away_projected_goals": 1.923610505795577,
       "home_projected_goals_elevenify": 1.04,
       "away_projected_goals_elevenify": 1.77
     },
@@ -164,8 +164,8 @@
       "fpl_home_team_name": "Crystal Palace",
       "fpl_away_team_id": 6,
       "fpl_away_team_name": "Chelsea",
-      "home_projected_goals": 1.1318525848667331,
-      "away_projected_goals": 1.8418515761679792,
+      "home_projected_goals": 1.1305736867318488,
+      "away_projected_goals": 1.844081262416752,
       "home_projected_goals_elevenify": 1.29,
       "away_projected_goals_elevenify": 1.88
     },
@@ -178,8 +178,8 @@
       "fpl_home_team_name": "Fulham",
       "fpl_away_team_id": 19,
       "fpl_away_team_name": "Spurs",
-      "home_projected_goals": 1.1757452907997266,
-      "away_projected_goals": 1.5722587433401332,
+      "home_projected_goals": 1.171935908256005,
+      "away_projected_goals": 1.5740891971700943,
       "home_projected_goals_elevenify": 1.16,
       "away_projected_goals_elevenify": 1.46
     },
@@ -192,8 +192,8 @@
       "fpl_home_team_name": "Ipswich",
       "fpl_away_team_id": 7,
       "fpl_away_team_name": "Coventry City",
-      "home_projected_goals": 1.5069387726918166,
-      "away_projected_goals": 1.2581297917687277,
+      "home_projected_goals": 1.5097018446973363,
+      "away_projected_goals": 1.2551165247819802,
       "home_projected_goals_elevenify": 1.53,
       "away_projected_goals_elevenify": 1.28
     },
@@ -206,8 +206,8 @@
       "fpl_home_team_name": "Leeds",
       "fpl_away_team_id": 15,
       "fpl_away_team_name": "Man City",
-      "home_projected_goals": 1.3019773523649398,
-      "away_projected_goals": 1.5542089772251568,
+      "home_projected_goals": 1.300130404530183,
+      "away_projected_goals": 1.5558699420763427,
       "home_projected_goals_elevenify": 1.23,
       "away_projected_goals_elevenify": 1.58
     },
@@ -220,8 +220,8 @@
       "fpl_home_team_name": "Man Utd",
       "fpl_away_team_id": 17,
       "fpl_away_team_name": "Newcastle",
-      "home_projected_goals": 1.8499249877444577,
-      "away_projected_goals": 1.401799284064351,
+      "home_projected_goals": 1.8547706081487627,
+      "away_projected_goals": 1.4070440991767672,
       "home_projected_goals_elevenify": 1.89,
       "away_projected_goals_elevenify": 1.42
     },
@@ -234,8 +234,8 @@
       "fpl_home_team_name": "Coventry City",
       "fpl_away_team_id": 9,
       "fpl_away_team_name": "Everton",
-      "home_projected_goals": null,
-      "away_projected_goals": null,
+      "home_projected_goals": 1.202335083417267,
+      "away_projected_goals": 1.5271200859592375,
       "home_projected_goals_elevenify": 1.16,
       "away_projected_goals_elevenify": 1.55
     },
